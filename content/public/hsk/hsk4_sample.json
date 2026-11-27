@@ -1,0 +1,931 @@
+{
+  "_meta": {
+    "name": "hsk4_sample",
+    "listVersion": "HSK 2.0(2012) 4급 — 2차 자료 기준 20단어 모두 4급. 공식 원문(新汉语水平考试词汇 2012年修订版) 직접 대조 못 함(확인 필요)",
+    "hsk3Note": "HSK 3.0(2021 标准 GF 0025-2021) 등급은 공식 词汇表 원문을 열어 보지 못해 20개 모두 null 유지(확인 필요). 2차 자료 후보값은 levelSources.candidates 참고. 주의: 2025년 11월 CTI 새 HSK 시험 대강(2026-07 시행 예정, 누적 300/500/1000/2000/3600/5400)은 2021 标准(누적 500/1272/2245/3245…)과 급 구분이 달라 같은 단어도 등급이 다를 수 있음",
+    "status": "초안",
+    "honesty": "AI 초안 + 03 AI 검수 완료(2026-11-20). 원어민 검수 전. 음성 파일이 아직 없어 듣지 못했으므로 발음 검수는 하지 않음(병음 표기만 확인). 저작권 항목은 법률 자문이 아니라 위험 식별",
+    "author": "09 dialogue-writer (AI)",
+    "reviewer": "03 mandarin-reviewer (AI, 2026-11-20)",
+    "nextReview": "원어민 검수(D-021) → nativeFinalCheck 항목 우선",
+    "levelSources": {
+      "checkedDate": "2026-11-20",
+      "method": "웹 검색 결과(제목·요약)만 확인. 공식 PDF·엑셀 원문은 열어 보지 못함. 아래 수치는 모두 2차 자료이며 검색 요약 기반이라 오류 가능",
+      "officialCandidates": [
+        { "list": "HSK 2.0 新汉语水平考试词汇(2012年修订版)", "where": "chinesetest.cn 대강 다운로드 페이지(godownload.do) — 위치 정보 출처: https://chinese-forums.com/forums/topic/39206-official-2012-new-hsk-vocabulary-lists", "status": "원문 미열람, 확인 필요" },
+        { "list": "国际中文教育中文水平等级标准 GF 0025-2021 词汇表", "where": "https://wuzhou.hfbook.cn/api/wzsc/arc/arc/file/CA1635406039455178/81630125/AT1665387053573178.pdf (검색 결과에 표준 원문 PDF로 표시), 출판: https://www.blcup.com/PInfo/index/10865", "status": "원문 미열람, 확인 필요" },
+        { "list": "新版HSK考试大纲(词汇、汉字、语法), 中外语言交流合作中心, 2025-11 발표", "where": "https://hsk.cn-bj.ufileos.com/3.0/%E6%96%B0%E7%89%88HSK%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B2%EF%BC%88%E8%AF%8D%E6%B1%87%E3%80%81%E6%B1%89%E5%AD%97%E3%80%81%E8%AF%AD%E6%B3%95%EF%BC%89.pdf", "status": "검색 요약에서 일부 단어 번호만 봄. 원문 미열람. 2021 标准과 다른 목록" }
+      ],
+      "secondary": [
+        "https://mandarinhq.com/2025/03/new-hsk-3-sentences/ (2021 标准 3급 973단어 목록으로 보임)",
+        "https://chill-chinese.com/blog/new-hsk-4/",
+        "https://studycli.org/wp-content/uploads/2026/04/hsk-4-vocab-list-hsk-v3.pdf (2025 대강 4급 1,001~2,000번)",
+        "https://www.doudou-chinese.com/downloads/hsk3-2025/all.pdf (2025 대강 전체)",
+        "https://studycli.org/zh-CN/hsk/hsk-levels-guide/ (2025 대강 시행 시기·누적 단어 수)"
+      ],
+      "candidates": [
+        { "zh": "麻烦", "std2021": "3 (MandarinHQ 3급 목록, 검색 요약)", "syllabus2025": "4 (#1494, CTI 대강 검색 요약)" },
+        { "zh": "难道", "std2021": "3 (MandarinHQ 3급 목록, 검색 요약)", "syllabus2025": "확인 필요" },
+        { "zh": "打扰·道歉·商量·提醒·推迟·原谅", "std2021": "확인 필요 (일부 사이트는 3급 표기)", "syllabus2025": "4 (#1118·#1144·#1629·#1731·#1756·#1901, 검색 요약)" },
+        { "zh": "竟然·既然·否则", "std2021": "4 (MandarinHQ·Chill Chinese 4급 목록, 검색 요약)", "syllabus2025": "竟然 4 (#1404, doudou), 나머지 확인 필요" },
+        { "zh": "适合", "std2021": "확인 필요", "syllabus2025": "4 (#1671 부근, studycli, 검색 요약)" },
+        { "zh": "合适·抱歉·失望·准时·千万·按时·正好·来不及", "std2021": "확인 필요", "syllabus2025": "확인 필요" }
+      ],
+      "result": "HSK 2.0: 20개 모두 4급(2차 자료 일치, 공식 원문 미대조). HSK 3.0(2021): 공식 확인 0개 → hsk3 전부 null. 후보값 있음 5개(麻烦·难道·竟然·既然·否则), 없음 15개",
+      "pmDecisionNeeded": "level.hsk3에 2021 标准과 2025 새 대강 중 무엇을 넣을지 결정 필요. 필요하면 필드를 hsk3_2021 / hsk3_2025로 나누는 것을 [제안]"
+    },
+    "decision": "D-066",
+    "created": "2026-11-20",
+    "updated": "2026-11-20",
+    "sourcePolicy": "모든 예문·짝꿍·퀴즈·대화는 자체 창작. 교재·드라마 문장 미사용. 让你久等了·有事好商量 등은 누구나 쓰는 관용구로만 사용",
+    "languageBase": "대륙 전국 공통 구어(D-021). 지역색·유행어 제외",
+    "pinyinRules": "성조 부호, 一·不 실제 발음 표기(变调 반영), 경성 무표기, 문장 첫 글자 대문자. 麻烦 máfan, 商量 shāngliang, 来不及 láibují 유지",
+    "aboveLevelOrOffList": [
+      { "zh": "添麻烦", "where": "HSK4-0003 collocations", "note": "添 = 5급 이상(추정), 매우 흔한 관용구라 유지" },
+      { "zh": "退", "where": "HSK4-D3", "note": "退(환불하다) 4급 소속 확인 필요(추정 5급 이상). 환불 장면에 필수" },
+      { "zh": "稍等", "where": "HSK4-D3", "note": "稍 단독은 5급 이상(추정). 稍微는 4급(추정). 가게 관용구" },
+      { "zh": "奶茶", "where": "HSK4-D2", "note": "HSK 목록 밖 생활어(추정). 奶·茶는 하위 급수" },
+      { "zh": "主动", "where": "HSK4-0006 collocations", "note": "4급 소속 확인 필요(추정 4급)" },
+      { "zh": "算了", "where": "HSK4-0017 examples", "note": "算 4급 소속 확인 필요(추정)" },
+      { "zh": "改", "where": "HSK4-0001·0006 examples", "note": "改变은 HSK 2.0 4급(추정), 改 단독은 확인 필요" },
+      { "zh": "挺", "where": "HSK4-0011, HSK4-D3", "note": "HSK 2.0 4급(추정, 기억 기반), 확인 필요" },
+      { "zh": "平时", "where": "HSK4-D3", "note": "HSK 2.0 4급(추정, 기억 기반), 확인 필요" },
+      { "zh": "打折", "where": "HSK4-D3", "note": "HSK 2.0 4급(추정, 기억 기반), 확인 필요" },
+      { "zh": "通知", "where": "HSK4-D1", "note": "HSK 2.0 4급(추정, 기억 기반), 확인 필요" },
+      { "zh": "提前", "where": "HSK4-0018 examples", "note": "HSK 2.0 4급(추정, 기억 기반), 확인 필요" },
+      { "zh": "下班", "where": "HSK4-D1 (03 검수에서 추가)", "note": "하위 급수 생활어(추정), 확인 필요" }
+    ],
+    "aboveLevelReviewNote": "03 대조: 위 13개(작가 표시 12개 + 下班) 모두 공식 원문을 열지 못해 기억·2차 자료 기반 (추정). 작가 표시(添·退·稍=5급 이상, 奶茶=목록 밖, 主动=4급)와 03 추정이 일치. 확정 아님, 확인 필요",
+    "nativeCheckVerdicts": [
+      { "item": "0008/0009 适合 뒤 대상 생략", "verdict": "작가 판단 유지(AI)", "note": "'我觉得不太适合'처럼 대상 생략 구어는 흔함. 그래서 合适 빈칸 보기에서 适合를 뺀 것이 맞음. 다만 0008 짝꿍 '不太适合'는 '대상을 받는 동사' 설명과 어긋나 '不太适合我'로 수정" },
+      { "item": "0009 '这个时间你看合适吗？'", "verdict": "자연스러움(AI)", "note": "'你看这个时间合适吗？'가 더 흔한 어순(추정)이나 둘 다 가능. why 설명만 '사람을 앞에 둔다'에서 '你看……合适吗로 묻는다'로 수정" },
+      { "item": "0012/0015 '请大家按时到'", "verdict": "작가 판단 유지(AI)", "note": "按时到도 자연스러워 보기에서 뺀 것이 맞음" },
+      { "item": "0014 미래 추측에 竟然 불가", "verdict": "부분 수정", "note": "'天气预报说明天竟然会下雪'처럼 새로 알게 된 사실에는 쓸 수 있어 why를 좁혀 고침" },
+      { "item": "0020 难道 말투 세기", "verdict": "설명 적절(AI)", "note": "따지는 반어라 윗사람에게는 피하는 편이 안전. '难道是他？'처럼 가벼운 추측 용법도 있음(원어민 확인)" },
+      { "item": "D2 6행 '我一直在等你，真有点儿失望。'", "verdict": "수정", "note": "친구 사이 감정 세기는 적당. 앞뒤 연결이 밋밋하고 真+有点儿 결합이 어색해 '我等了你这么久，真的有点儿失望。'으로 변경" },
+      { "item": "D3 8행 '这件蓝的应该挺适合您'", "verdict": "자연스러움(AI)", "note": "점원 말투로 무난. 끝에 的를 붙인 '挺适合您的'도 가능" },
+      { "item": "건수 차이", "verdict": "참고", "note": "요청서는 8건이라 했으나 작가 nativeCheck는 7건. 7건만 판정함" }
+    ],
+    "nativeFinalCheck": [
+      "원어민 최종 확인 필요 — HSK4-0012 cloze1: 准时 외 오답(正好·竟然·千万)이 확실히 틀리는지",
+      "HSK4-0014 cloze1 '他正好没来'가 문법상 가능해 정답이 둘로 보일 여지가 있는지",
+      "HSK4-0006 confusables '我跟你道歉' vs '我向你道歉' 구어 빈도",
+      "HSK4-0005 예문 '请多原谅'와 '请多包涵' 중 어느 쪽이 더 자연스러운지",
+      "HSK4-0018 否则의 구어 빈도 설명(친구 사이에는 不然이 더 흔하다)",
+      "HSK4-0016 예문 '一共一百块，正好。'의 의미가 바로 통하는지(손님이 정확히 낸 상황)",
+      "HSK4-D1 신입이 선배에게 '明白，否则……'라고 말하는 말투",
+      "HSK4-D3 '您平时穿多大号的？' vs '穿什么码？' 매장 실제 표현",
+      "병음: 提醒 tíxǐng / 来不及 láibují / 麻烦 máfan 경성 처리 방침",
+      "음성 생성 후 발음·성조 청취 검수(이번에는 오디오 없음)"
+    ],
+    "copyrightCheck": {
+      "scope": "content/private/lab/ep01_sessions.json, ep02_sessions.json의 zh 문장을 핵심 단어·일상어 검색으로 문장 단위 대조(전체 문장 1:1 자동 비교는 아님)",
+      "result": "드라마 원문 줄과 같은 문장 0건. 연구실 자체 창작 롤플레잉 줄과 같은 문장 1건(不好意思，又麻烦你了。), 비슷한 문장 1건(你来得正好，帮我…) → 둘 다 공개판에서 바꿈",
+      "textbook": "교재 원문 전체와는 대조 못 함. 既然来了，就多玩儿几天吧 / 他竟然忘了我的生日처럼 흔한 짧은 문장은 교재·사전과 우연히 같을 수 있음(위험 낮음, 추정). PM 유출 검사로 추가 확인 권장",
+      "note": "법률 자문 아님, 위험 식별만"
+    },
+    "reviewLog": [
+      ["HSK4-0002 quiz.cloze[0].choices", "原谅", "商量", "'我不原谅你了'가 문법상 맞아 정답이 둘이 될 수 있음"],
+      ["HSK4-0003 examples[2]", "不好意思，又麻烦你了。", "又麻烦你跑一趟，真不好意思。", "연구실 ep02 롤플레잉 줄과 같은 문장. 공개판과 비공개 자료 겹침 제거"],
+      ["HSK4-0005 examples[2]", "第一次来，有不懂的请原谅。", "我是新来的，有做得不好的地方，请多原谅。", "'有不懂的请原谅'는 어색함. 양해를 구하는 자연스러운 꼴로"],
+      ["HSK4-0006 quiz.cloze[0].choices", "商量", "打扰", "'快去跟她商量'이 문법상 맞아 오답이 정답이 될 수 있음"],
+      ["HSK4-0008 collocations[2]", "不太适合", "不太适合我", "适合=대상을 받는 동사라는 설명과 일치시킴"],
+      ["HSK4-0009 mistakes[0].why", "사람은 앞에 두거나", "'你看……合适吗？'로 묻고", "你看은 合适의 대상이 아니라 '네가 보기에'라서 설명 정정"],
+      ["HSK4-0011 examples[0].ko + complete[0].ko", "이번 시험 결과에 좀 실망했어.", "이번 시험은 좀 실망스러웠어.", "중국어에 '결과(成绩)'가 없음. 번역을 원문에 맞춤"],
+      ["HSK4-0011 examples[2]", "电影没有想的那么好", "电影没有我想的那么好", "주어 我를 넣어 더 자연스럽게"],
+      ["HSK4-0013 situation + mistakes[0].why", "남에게 하는 당부에만", "당부·다짐(我千万不能忘도 가능)", "스스로 다짐하는 千万 용법이 있어 과잉 일반화 수정"],
+      ["HSK4-0014 mistakes[0].why", "앞으로의 추측에는 可能", "단순한 추측에는 可能 + 예외 예시", "새로 알게 된 미래 사실에는 竟然 가능"],
+      ["HSK4-0014 quiz.cloze[0].ko", "걔가 안 왔어.", "글쎄 걔가 안 왔더라.", "竟然의 놀람이 번역에 없었음"],
+      ["HSK4-0014 quiz.cloze[1].choices", "按时", "否则", "'他按时来了'가 말이 돼 정답이 둘이 됨"],
+      ["HSK4-0016 examples[0]", "你来得正好，帮我看看。", "你来得正好，这道题我不会。", "연구실 자체 문장 '你来得正好，帮我搬一下。'와 거의 같음"],
+      ["HSK4-0018 situation", "否则도 일상 대화에서 자주 들립니다", "不然보다 조금 딱딱, 친구끼리는 不然이 더 흔함", "否则의 문체 수준 정정"],
+      ["HSK4-0018 examples[1]", "否则没座位了", "否则就没座位了", "결과절에 就를 넣어 더 자연스럽게(병음 jiù 추가)"],
+      ["HSK4-0019 examples[2].ko + complete[0].ko", "너무 늦었어, 이미 늦었어.", "너무 늦었어, 이제는 시간이 안 돼.", "같은 말 반복 번역 정리"],
+      ["HSK4-0019 quiz.cloze[1]", "___吃早饭。", "___吃早饭了。", "지난 일에서 来不及 뒤 了가 있어야 자연스러움"],
+      ["HSK4-D1 10행", "明天中午你提醒我一下，我再发个通知。", "今天下班前你提醒我一下，我来发个通知。", "내일 오전 회의를 미루는데 공지를 내일 점심에 내면 늦음(논리 오류). 提醒 유지"],
+      ["HSK4-D2 6행", "我一直在等你，真有点儿失望。", "我等了你这么久，真的有点儿失望。", "nativeCheck 판정 결과. 失望 유지"],
+      ["HSK4-D2 8행", "请我吃饭", "请我吃顿饭", "구어에서 '밥 한 끼'로 더 자연스러움(병음 dùn 추가)"],
+      ["HSK4-D3 4행", "您平时穿多大的？", "您平时穿多大号的？", "매장에서 치수를 묻는 꼴로 명확하게"],
+      ["_meta.honesty", "…원어민 검수 아님. 오디오 미제작·미청취", "원어민 검수 전. 음성 파일이 아직 없어 듣지 못했으므로…", "PM 유출 검사: 비공개 교재 목록 파일(inventory_part2.md) 8행의 고지 문구와 글자가 겹침. 해당 8행은 교재 본문이 아니라 AI 고지 문구였음. 공개 파일 문구를 다르게 씀"]
+    ],
+    "nativeCheck": [
+      "HSK4-0008/0009: '不太适合'처럼 适合 뒤 대상 생략 구어가 흔한지 — 퀴즈 오답 보기에서 适合를 뺀 이유",
+      "HSK4-0009 mistakes: right '这个时间你看合适吗？'의 자연스러움",
+      "HSK4-0012/0015: '请大家按时到'도 자연스러워 准时 빈칸 보기에서 按时를 뺐음 — 판단 확인",
+      "HSK4-0014 mistakes: 미래 추측에 竟然 불가 설명의 정확도",
+      "HSK4-0020: 难道 말투 세기(윗사람에게 써도 되는 정도)",
+      "HSK4-D2 6행 '我一直在等你，真有点儿失望。' 친구 사이 감정 세기",
+      "HSK4-D3 8행 '这件蓝的应该挺适合您' 점원 말투"
+    ]
+  },
+  "words": [
+    {
+      "id": "HSK4-0001",
+      "hanzi": "提醒",
+      "pinyin": "tíxǐng",
+      "pos": "동사",
+      "ko": "일깨워 주다, 미리 알려 주다",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "잊어버릴까 봐 상대에게 미리 말해 달라고 부탁하거나, 챙길 것을 알려 줄 때 씁니다. 단체 메신저에서 '提醒一下'로 공지를 시작하기도 합니다.",
+      "examples": [
+        { "zh": "明天早上记得提醒我。", "pinyin": "Míngtiān zǎoshang jìde tíxǐng wǒ.", "ko": "내일 아침에 나한테 꼭 말해 줘." },
+        { "zh": "谢谢你提醒我带伞。", "pinyin": "Xièxie nǐ tíxǐng wǒ dài sǎn.", "ko": "우산 챙기라고 알려 줘서 고마워." },
+        { "zh": "提醒一下，会议改到三点了。", "pinyin": "Tíxǐng yíxià, huìyì gǎi dào sān diǎn le.", "ko": "알려 드려요, 회의가 3시로 바뀌었어요.", "note": "단체 공지 첫마디로 자주 쓴다" }
+      ],
+      "collocations": [
+        { "zh": "提醒我", "pinyin": "tíxǐng wǒ", "ko": "나한테 알려 주다", "type": "동목" },
+        { "zh": "提醒一下", "pinyin": "tíxǐng yíxià", "ko": "한번 알려 주다, 참고로 말하자면", "type": "관용" },
+        { "zh": "到时候提醒我", "pinyin": "dào shíhou tíxǐng wǒ", "ko": "때 되면 알려 줘", "type": "관용" },
+        { "zh": "及时提醒", "pinyin": "jíshí tíxǐng", "ko": "제때 알려 주다", "type": "부동" }
+      ],
+      "mistakes": [
+        { "wrong": "我突然提醒了一件事。", "right": "我突然想起了一件事。", "why": "提醒은 남에게 알려 주는 것입니다. 내가 스스로 떠올릴 때는 想起를 씁니다." },
+        { "wrong": "请提醒给我。", "right": "请提醒我。", "why": "提醒은 사람을 바로 목적어로 받습니다. 给가 필요 없습니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "我怕忘了，你到时候___我一下。", "answer": "提醒", "choices": ["提醒", "商量", "打扰", "原谅"], "ko": "잊을까 봐 그래, 때 되면 나한테 좀 알려 줘." },
+          { "zh_with_blank": "谢谢你___我带钥匙。", "answer": "提醒", "choices": ["提醒", "麻烦", "推迟", "道歉"], "ko": "열쇠 챙기라고 알려 줘서 고마워." }
+        ],
+        "complete": [
+          { "ko": "내일 아침에 나한테 꼭 말해 줘.", "answer_zh": "明天早上记得提醒我。", "answer_pinyin": "Míngtiān zǎoshang jìde tíxǐng wǒ.", "chunks": ["明天早上", "记得", "提醒", "我"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0002",
+      "hanzi": "打扰",
+      "pinyin": "dǎrǎo",
+      "pos": "동사",
+      "ko": "방해하다, 실례하다",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "남에게 말을 걸거나 연락할 때 '실례합니다'라는 뜻으로 씁니다. 대화나 방문을 마칠 때 '더 방해 안 할게요(이만 갈게요)'라는 인사로도 자주 씁니다.",
+      "examples": [
+        { "zh": "不好意思，打扰一下。", "pinyin": "Bù hǎoyìsi, dǎrǎo yíxià.", "ko": "죄송한데 잠깐 실례할게요." },
+        { "zh": "你先休息，我不打扰你了。", "pinyin": "Nǐ xiān xiūxi, wǒ bù dǎrǎo nǐ le.", "ko": "먼저 쉬어, 더 방해 안 할게.", "note": "전화·방문을 마칠 때 쓰는 인사" },
+        { "zh": "他在写作业，别去打扰他。", "pinyin": "Tā zài xiě zuòyè, bié qù dǎrǎo tā.", "ko": "걔 숙제하는 중이니까 방해하지 마." }
+      ],
+      "collocations": [
+        { "zh": "打扰一下", "pinyin": "dǎrǎo yíxià", "ko": "잠깐 실례합니다", "type": "관용" },
+        { "zh": "不打扰了", "pinyin": "bù dǎrǎo le", "ko": "이만 갈게요, 이만 끊을게요", "type": "관용" },
+        { "zh": "打扰别人", "pinyin": "dǎrǎo biérén", "ko": "남을 방해하다", "type": "동목" },
+        { "zh": "打扰你休息", "pinyin": "dǎrǎo nǐ xiūxi", "ko": "쉬는데 방해하다", "type": "동목" }
+      ],
+      "mistakes": [
+        { "wrong": "打扰你帮我拿一下。", "right": "麻烦你帮我拿一下。", "why": "부탁을 시작할 때는 '麻烦你 + 동사'를 씁니다. 打扰 뒤에 부탁하는 동작을 바로 잇지 않습니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "你先忙吧，我不___你了。", "answer": "打扰", "choices": ["打扰", "商量", "推迟", "道歉"], "ko": "먼저 일 봐, 더 방해 안 할게." },
+          { "zh_with_blank": "不好意思，___一下，请问洗手间在哪儿？", "answer": "打扰", "choices": ["打扰", "提醒", "商量", "推迟"], "ko": "죄송한데 잠깐 실례할게요, 화장실이 어디예요?" }
+        ],
+        "complete": [
+          { "ko": "먼저 쉬어, 더 방해 안 할게.", "answer_zh": "你先休息，我不打扰你了。", "answer_pinyin": "Nǐ xiān xiūxi, wǒ bù dǎrǎo nǐ le.", "chunks": ["你先休息，", "我不", "打扰你", "了"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0003",
+      "hanzi": "麻烦",
+      "pinyin": "máfan",
+      "pos": "동사(형용사 겸)",
+      "ko": "번거롭게 하다, 수고를 끼치다 / 번거롭다",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "남에게 정중하게 부탁할 때 '麻烦你……'로 말을 시작합니다. 일이 복잡하고 귀찮을 때는 형용사로 '太麻烦了'라고 합니다.",
+      "examples": [
+        { "zh": "麻烦你帮我拿一下。", "pinyin": "Máfan nǐ bāng wǒ ná yíxià.", "ko": "번거롭겠지만 그것 좀 집어 줄래요?" },
+        { "zh": "这件事太麻烦了。", "pinyin": "Zhè jiàn shì tài máfan le.", "ko": "이 일 너무 번거로워." },
+        { "zh": "又麻烦你跑一趟，真不好意思。", "pinyin": "Yòu máfan nǐ pǎo yí tàng, zhēn bù hǎoyìsi.", "ko": "또 걸음하게 해서 정말 미안해." }
+      ],
+      "collocations": [
+        { "zh": "麻烦你", "pinyin": "máfan nǐ", "ko": "번거롭겠지만 (부탁해요)", "type": "동목" },
+        { "zh": "太麻烦了", "pinyin": "tài máfan le", "ko": "너무 번거롭다", "type": "관용" },
+        { "zh": "麻烦事", "pinyin": "máfan shì", "ko": "귀찮은 일", "type": "형명" },
+        { "zh": "给你添麻烦了", "pinyin": "gěi nǐ tiān máfan le", "ko": "폐를 끼쳤네요", "type": "관용", "note": "添은 5급 이상(추정)" },
+        { "zh": "怕麻烦", "pinyin": "pà máfan", "ko": "번거로운 걸 싫어하다", "type": "동목" }
+      ],
+      "mistakes": [
+        { "wrong": "谢谢你的麻烦。", "right": "麻烦你了，谢谢！", "why": "麻烦은 내가 상대에게 끼친 수고를 말합니다. 고마움을 말할 때는 '麻烦你了'나 '谢谢你帮忙'처럼 씁니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "___你帮我看一下这个包，我马上回来。", "answer": "麻烦", "choices": ["麻烦", "打扰", "提醒", "原谅"], "ko": "번거롭겠지만 이 가방 좀 봐 줄래요? 금방 올게요." },
+          { "zh_with_blank": "换手机号太___了，我不想换。", "answer": "麻烦", "choices": ["麻烦", "合适", "失望", "准时"], "ko": "휴대폰 번호 바꾸는 건 너무 번거로워서 안 바꾸고 싶어." }
+        ],
+        "complete": [
+          { "ko": "번거롭겠지만 그것 좀 집어 줄래요?", "answer_zh": "麻烦你帮我拿一下。", "answer_pinyin": "Máfan nǐ bāng wǒ ná yíxià.", "chunks": ["麻烦你", "帮我", "拿", "一下"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0004",
+      "hanzi": "商量",
+      "pinyin": "shāngliang",
+      "pos": "동사",
+      "ko": "상의하다, 의논하다",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "혼자 정하지 않고 가족·동료와 의논할 때 씁니다. '我们商量一下'는 결정을 잠시 미루는 부드러운 말로도 쓰입니다.",
+      "examples": [
+        { "zh": "我回去跟家人商量商量。", "pinyin": "Wǒ huíqu gēn jiārén shāngliang shāngliang.", "ko": "집에 가서 가족이랑 좀 상의해 볼게." },
+        { "zh": "这件事你怎么不跟我商量？", "pinyin": "Zhè jiàn shì nǐ zěnme bù gēn wǒ shāngliang?", "ko": "이 일을 왜 나랑 상의 안 했어?" },
+        { "zh": "有事好商量，别生气。", "pinyin": "Yǒu shì hǎo shāngliang, bié shēngqì.", "ko": "무슨 일이든 말로 풀자, 화내지 마.", "note": "다툼을 말릴 때 쓰는 관용구" }
+      ],
+      "collocations": [
+        { "zh": "跟……商量", "pinyin": "gēn … shāngliang", "ko": "~와 상의하다", "type": "관용" },
+        { "zh": "商量一下", "pinyin": "shāngliang yíxià", "ko": "좀 의논해 보다", "type": "관용" },
+        { "zh": "有事好商量", "pinyin": "yǒu shì hǎo shāngliang", "ko": "일이 있으면 말로 풀자", "type": "관용" },
+        { "zh": "商量好了", "pinyin": "shāngliang hǎo le", "ko": "의논해서 정했다", "type": "관용" },
+        { "zh": "商量事情", "pinyin": "shāngliang shìqing", "ko": "일을 의논하다", "type": "동목" }
+      ],
+      "mistakes": [
+        { "wrong": "我商量了妈妈。", "right": "我跟妈妈商量了。", "why": "상의하는 상대는 목적어가 아니라 '跟/和 + 사람'으로 동사 앞에 둡니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "我们___一下再决定吧。", "answer": "商量", "choices": ["商量", "提醒", "原谅", "道歉"], "ko": "우리 좀 의논해 보고 결정하자." },
+          { "zh_with_blank": "这么大的事，你应该先跟家人___。", "answer": "商量", "choices": ["商量", "打扰", "推迟", "原谅"], "ko": "이렇게 큰일이면 먼저 가족이랑 상의해야지." }
+        ],
+        "complete": [
+          { "ko": "집에 가서 가족이랑 좀 상의해 볼게.", "answer_zh": "我回去跟家人商量商量。", "answer_pinyin": "Wǒ huíqu gēn jiārén shāngliang shāngliang.", "chunks": ["我", "回去", "跟家人", "商量商量"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0005",
+      "hanzi": "原谅",
+      "pinyin": "yuánliàng",
+      "pos": "동사",
+      "ko": "용서하다, 너그럽게 봐주다",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "잘못을 사과하며 용서를 구하거나, 상대를 봐줄지 말할 때 씁니다. 가벼운 실례에도 '请原谅(양해해 주세요)'을 정중하게 씁니다.",
+      "examples": [
+        { "zh": "这次就原谅他吧。", "pinyin": "Zhè cì jiù yuánliàng tā ba.", "ko": "이번엔 그냥 봐주자." },
+        { "zh": "我错了，你能原谅我吗？", "pinyin": "Wǒ cuò le, nǐ néng yuánliàng wǒ ma?", "ko": "내가 잘못했어, 용서해 줄 수 있어?" },
+        { "zh": "我是新来的，有做得不好的地方，请多原谅。", "pinyin": "Wǒ shì xīn lái de, yǒu zuò de bù hǎo de dìfang, qǐng duō yuánliàng.", "ko": "새로 와서 부족한 점이 있으면 너그럽게 봐주세요." }
+      ],
+      "collocations": [
+        { "zh": "原谅我", "pinyin": "yuánliàng wǒ", "ko": "나를 용서하다", "type": "동목" },
+        { "zh": "请原谅", "pinyin": "qǐng yuánliàng", "ko": "양해해 주세요", "type": "관용" },
+        { "zh": "不能原谅", "pinyin": "bù néng yuánliàng", "ko": "용서할 수 없다", "type": "부동" },
+        { "zh": "原谅他这一次", "pinyin": "yuánliàng tā zhè yí cì", "ko": "이번 한 번 봐주다", "type": "동목" }
+      ],
+      "mistakes": [
+        { "wrong": "我向他原谅了。", "right": "我请他原谅我。", "why": "原谅의 주어는 용서하는 사람입니다. 용서를 구할 때는 '请你原谅我'라고 하거나 '向他道歉'을 씁니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "他已经道歉了，你就___他吧。", "answer": "原谅", "choices": ["原谅", "提醒", "打扰", "商量"], "ko": "걔가 벌써 사과했으니까 그냥 용서해 줘." },
+          { "zh_with_blank": "我真的错了，请你___我。", "answer": "原谅", "choices": ["原谅", "道歉", "打扰", "推迟"], "ko": "내가 정말 잘못했어, 용서해 줘." }
+        ],
+        "complete": [
+          { "ko": "이번엔 그냥 봐주자.", "answer_zh": "这次就原谅他吧。", "answer_pinyin": "Zhè cì jiù yuánliàng tā ba.", "chunks": ["这次", "就", "原谅", "他吧"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0006",
+      "hanzi": "道歉",
+      "pinyin": "dàoqiàn",
+      "pos": "동사(이합)",
+      "ko": "사과하다",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "잘못을 인정하고 사과하는 '행동'을 말할 때 씁니다. 사과받는 사람은 '跟/向 + 사람'으로 앞에 두고, 중간을 나눠 '道个歉'라고도 합니다.",
+      "examples": [
+        { "zh": "你应该跟他道个歉。", "pinyin": "Nǐ yīnggāi gēn tā dào ge qiàn.", "ko": "너 걔한테 사과 한마디 해야 돼.", "note": "이합동사라 가운데에 个·过가 들어간다" },
+        { "zh": "我已经向她道过歉了。", "pinyin": "Wǒ yǐjīng xiàng tā dào guo qiàn le.", "ko": "나 이미 걔한테 사과했어." },
+        { "zh": "只道歉没有用，你得改。", "pinyin": "Zhǐ dàoqiàn méiyǒu yòng, nǐ děi gǎi.", "ko": "사과만 해서는 소용없어, 고쳐야지." }
+      ],
+      "collocations": [
+        { "zh": "跟……道歉", "pinyin": "gēn … dàoqiàn", "ko": "~에게 사과하다", "type": "관용" },
+        { "zh": "道个歉", "pinyin": "dào ge qiàn", "ko": "사과 한마디 하다", "type": "관용" },
+        { "zh": "向你道歉", "pinyin": "xiàng nǐ dàoqiàn", "ko": "당신에게 사과드리다", "type": "관용" },
+        { "zh": "主动道歉", "pinyin": "zhǔdòng dàoqiàn", "ko": "먼저 사과하다", "type": "부동" }
+      ],
+      "confusables": [
+        {
+          "word": "抱歉",
+          "pinyin": "bàoqiàn",
+          "linkedId": "HSK4-0010",
+          "diff": "道歉은 '사과하는 행동'을 나타내는 동사(이합)로 '跟/向 + 사람 + 道歉' 형태로 씁니다.\n抱歉은 '미안한 마음'을 나타내는 형용사로 '很抱歉, 抱歉……'처럼 씁니다.\n'道歉你', '很道歉'은 틀리고, '我向你抱歉'도 틀립니다.",
+          "examples": [
+            { "zh": "我跟你道歉。", "pinyin": "Wǒ gēn nǐ dàoqiàn.", "ko": "너한테 사과할게." },
+            { "zh": "真抱歉，我来晚了。", "pinyin": "Zhēn bàoqiàn, wǒ lái wǎn le.", "ko": "정말 미안, 늦었어." }
+          ]
+        }
+      ],
+      "mistakes": [
+        { "wrong": "我道歉你。", "right": "我跟你道歉。", "why": "道歉은 목적어를 받지 않습니다. 사과받는 사람은 跟/向으로 앞에 둡니다." },
+        { "wrong": "我很道歉。", "right": "我很抱歉。", "why": "道歉은 동사라 很과 함께 쓰지 않습니다. 미안한 마음은 형용사 抱歉으로 말합니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "是你不对，快去跟她___。", "answer": "道歉", "choices": ["道歉", "原谅", "打扰", "提醒"], "ko": "네가 잘못했으니까 얼른 가서 걔한테 사과해." },
+          { "zh_with_blank": "他向我___了，我也不生气了。", "answer": "道歉", "choices": ["道歉", "原谅", "打扰", "提醒"], "ko": "걔가 나한테 사과해서 나도 이제 화 안 나." }
+        ],
+        "complete": [
+          { "ko": "너 걔한테 사과 한마디 해야 돼.", "answer_zh": "你应该跟他道个歉。", "answer_pinyin": "Nǐ yīnggāi gēn tā dào ge qiàn.", "chunks": ["你", "应该", "跟他", "道个歉"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0007",
+      "hanzi": "推迟",
+      "pinyin": "tuīchí",
+      "pos": "동사",
+      "ko": "미루다, 연기하다",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "회의·약속·경기 시간을 뒤로 미룰 때 씁니다. 바뀐 날짜는 '推迟到 + 시점', 미룬 길이는 '推迟 + 시간의 양'으로 말합니다.",
+      "examples": [
+        { "zh": "会议推迟到下周一了。", "pinyin": "Huìyì tuīchí dào xià zhōuyī le.", "ko": "회의가 다음 주 월요일로 미뤄졌어." },
+        { "zh": "我们能不能推迟半个小时？", "pinyin": "Wǒmen néng bu néng tuīchí bàn ge xiǎoshí?", "ko": "우리 30분만 미룰 수 있을까?" },
+        { "zh": "因为下雨，比赛推迟了。", "pinyin": "Yīnwèi xià yǔ, bǐsài tuīchí le.", "ko": "비 때문에 경기가 연기됐어." }
+      ],
+      "collocations": [
+        { "zh": "推迟会议", "pinyin": "tuīchí huìyì", "ko": "회의를 미루다", "type": "동목" },
+        { "zh": "推迟出发", "pinyin": "tuīchí chūfā", "ko": "출발을 미루다", "type": "동목" },
+        { "zh": "推迟到下周", "pinyin": "tuīchí dào xià zhōu", "ko": "다음 주로 미루다", "type": "관용" },
+        { "zh": "推迟一个小时", "pinyin": "tuīchí yí ge xiǎoshí", "ko": "한 시간 미루다", "type": "관용" }
+      ],
+      "mistakes": [
+        { "wrong": "会议推迟了下周。", "right": "会议推迟到下周了。", "why": "바뀐 날짜(시점) 앞에는 到가 필요합니다. '一个小时'처럼 시간의 양은 到 없이 바로 씁니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "下雨了，比赛___到明天了。", "answer": "推迟", "choices": ["推迟", "商量", "提醒", "打扰"], "ko": "비가 와서 경기가 내일로 미뤄졌어." },
+          { "zh_with_blank": "我有点儿事，能不能___半个小时？", "answer": "推迟", "choices": ["推迟", "原谅", "打扰", "道歉"], "ko": "나 일이 좀 있어서 그런데, 30분만 미룰 수 있을까?" }
+        ],
+        "complete": [
+          { "ko": "회의가 다음 주 월요일로 미뤄졌어.", "answer_zh": "会议推迟到下周一了。", "answer_pinyin": "Huìyì tuīchí dào xià zhōuyī le.", "chunks": ["会议", "推迟", "到", "下周一了"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0008",
+      "hanzi": "适合",
+      "pinyin": "shìhé",
+      "pos": "동사",
+      "ko": "~에 알맞다, ~에 어울리다(대상을 받음)",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "옷·일·장소가 어떤 사람이나 상황에 맞는지 말할 때 씁니다. 뒤에 대상(你, 孩子)이나 동작(做……)을 바로 붙입니다.",
+      "examples": [
+        { "zh": "这个颜色很适合你。", "pinyin": "Zhège yánsè hěn shìhé nǐ.", "ko": "이 색 너한테 잘 어울려." },
+        { "zh": "这家饭馆适合带孩子来。", "pinyin": "Zhè jiā fànguǎn shìhé dài háizi lái.", "ko": "이 식당은 애 데리고 오기 좋아." },
+        { "zh": "这份工作不太适合我。", "pinyin": "Zhè fèn gōngzuò bú tài shìhé wǒ.", "ko": "이 일은 나랑 잘 안 맞아." }
+      ],
+      "collocations": [
+        { "zh": "适合你", "pinyin": "shìhé nǐ", "ko": "너한테 어울리다", "type": "동목" },
+        { "zh": "适合孩子", "pinyin": "shìhé háizi", "ko": "아이에게 알맞다", "type": "동목" },
+        { "zh": "不太适合我", "pinyin": "bú tài shìhé wǒ", "ko": "나한테 별로 안 맞다", "type": "부동" },
+        { "zh": "适合夏天穿", "pinyin": "shìhé xiàtiān chuān", "ko": "여름에 입기 좋다", "type": "관용" }
+      ],
+      "confusables": [
+        {
+          "word": "合适",
+          "pinyin": "héshì",
+          "linkedId": "HSK4-0009",
+          "diff": "适合는 동사라 뒤에 대상이 옵니다(适合你, 适合孩子).\n合适는 형용사라 뒤에 대상을 받지 못합니다(很合适, 合适的时间).\n'合适你'는 틀립니다. 대상을 말하려면 适合你로 바꾸거나 '你穿很合适'처럼 씁니다.",
+          "examples": [
+            { "zh": "这件衣服很适合你。", "pinyin": "Zhè jiàn yīfu hěn shìhé nǐ.", "ko": "이 옷 너한테 잘 어울려." },
+            { "zh": "这件衣服你穿很合适。", "pinyin": "Zhè jiàn yīfu nǐ chuān hěn héshì.", "ko": "이 옷 네가 입으니까 딱 맞네." }
+          ]
+        }
+      ],
+      "mistakes": [
+        { "wrong": "这件衣服很合适你。", "right": "这件衣服很适合你。", "why": "合适는 형용사라 뒤에 사람(你)을 둘 수 없습니다. 대상을 받는 동사 适合를 씁니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "这条裙子很___你，买吧！", "answer": "适合", "choices": ["适合", "合适", "原谅", "提醒"], "ko": "이 치마 너한테 잘 어울려, 사!", "note": "合适는 헷갈리는 쌍 확인용 오답(품사 다름, 의도적)" },
+          { "zh_with_blank": "我觉得这份工作不太___我。", "answer": "适合", "choices": ["适合", "原谅", "商量", "推迟"], "ko": "이 일은 나랑 별로 안 맞는 것 같아." }
+        ],
+        "complete": [
+          { "ko": "이 색 너한테 잘 어울려.", "answer_zh": "这个颜色很适合你。", "answer_pinyin": "Zhège yánsè hěn shìhé nǐ.", "chunks": ["这个", "颜色", "很适合", "你"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0009",
+      "hanzi": "合适",
+      "pinyin": "héshì",
+      "pos": "형용사",
+      "ko": "알맞다, 적당하다(대상을 받지 않음)",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "시간·크기·가격·사람이 조건에 맞는지 말할 때 씁니다. 약속 시간을 정할 때 '你看合适吗？'처럼 상대 의견을 묻는 말로 자주 씁니다.",
+      "examples": [
+        { "zh": "明天下午三点，你看合适吗？", "pinyin": "Míngtiān xiàwǔ sān diǎn, nǐ kàn héshì ma?", "ko": "내일 오후 3시, 괜찮을까?" },
+        { "zh": "这双鞋大小正合适。", "pinyin": "Zhè shuāng xié dàxiǎo zhèng héshì.", "ko": "이 신발 사이즈 딱 맞아." },
+        { "zh": "我一直没找到合适的机会。", "pinyin": "Wǒ yìzhí méi zhǎodào héshì de jīhuì.", "ko": "계속 적당한 기회를 못 찾았어." }
+      ],
+      "collocations": [
+        { "zh": "合适的时间", "pinyin": "héshì de shíjiān", "ko": "적당한 시간", "type": "형명" },
+        { "zh": "合适的人", "pinyin": "héshì de rén", "ko": "알맞은 사람", "type": "형명" },
+        { "zh": "正合适", "pinyin": "zhèng héshì", "ko": "딱 맞다", "type": "부동" },
+        { "zh": "不太合适", "pinyin": "bú tài héshì", "ko": "별로 안 맞다, 좀 곤란하다", "type": "부동" },
+        { "zh": "价格合适", "pinyin": "jiàgé héshì", "ko": "가격이 적당하다", "type": "관용" }
+      ],
+      "confusables": [
+        {
+          "word": "适合",
+          "pinyin": "shìhé",
+          "linkedId": "HSK4-0008",
+          "diff": "合适는 형용사라 '很合适, 合适的 + 명사'로 씁니다. 뒤에 대상이 오지 않습니다.\n适合는 동사라 '适合 + 대상'으로 씁니다.\n'这个时间合适你吗？'는 틀립니다. 대상이 필요하면 适合를 씁니다.",
+          "examples": [
+            { "zh": "这个时间合适吗？", "pinyin": "Zhège shíjiān héshì ma?", "ko": "이 시간 괜찮아?" },
+            { "zh": "这个时间适合你吗？", "pinyin": "Zhège shíjiān shìhé nǐ ma?", "ko": "이 시간 너한테 괜찮아?" }
+          ]
+        }
+      ],
+      "mistakes": [
+        { "wrong": "这个时间合适你吗？", "right": "这个时间你看合适吗？", "why": "合适는 형용사라 뒤에 사람을 두지 않습니다. 상대 의견을 물을 때는 '你看……合适吗？'로 묻고, 대상을 꼭 말하려면 适合你로 바꿉니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "这件衣服有点儿大，不太___。", "answer": "合适", "choices": ["合适", "准时", "失望", "抱歉"], "ko": "이 옷 좀 커서 별로 안 맞아." },
+          { "zh_with_blank": "你帮我找一个___的时间吧。", "answer": "合适", "choices": ["合适", "准时", "抱歉", "失望"], "ko": "적당한 시간 좀 찾아 줘." }
+        ],
+        "complete": [
+          { "ko": "내일 오후 3시, 괜찮을까?", "answer_zh": "明天下午三点，你看合适吗？", "answer_pinyin": "Míngtiān xiàwǔ sān diǎn, nǐ kàn héshì ma?", "chunks": ["明天下午三点，", "你", "看", "合适吗"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0010",
+      "hanzi": "抱歉",
+      "pinyin": "bàoqiàn",
+      "pos": "형용사",
+      "ko": "미안하다, 죄송하다",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "对不起보다 조금 정중하고 부드러운 사과입니다. 거절하거나 기다리게 했을 때 '很抱歉……', '抱歉，……'로 말을 시작합니다.",
+      "examples": [
+        { "zh": "抱歉，让你久等了。", "pinyin": "Bàoqiàn, ràng nǐ jiǔ děng le.", "ko": "미안, 오래 기다리게 했네." },
+        { "zh": "很抱歉，我明天去不了。", "pinyin": "Hěn bàoqiàn, wǒ míngtiān qù bu liǎo.", "ko": "정말 미안한데 내일 못 가." },
+        { "zh": "真抱歉，我忘了带你的书。", "pinyin": "Zhēn bàoqiàn, wǒ wàng le dài nǐ de shū.", "ko": "정말 미안, 네 책 가져오는 걸 깜빡했어." }
+      ],
+      "collocations": [
+        { "zh": "很抱歉", "pinyin": "hěn bàoqiàn", "ko": "정말 죄송합니다", "type": "부동" },
+        { "zh": "真抱歉", "pinyin": "zhēn bàoqiàn", "ko": "정말 미안해", "type": "부동" },
+        { "zh": "抱歉，让你久等了", "pinyin": "bàoqiàn, ràng nǐ jiǔ děng le", "ko": "오래 기다리게 해서 미안", "type": "관용" },
+        { "zh": "感到抱歉", "pinyin": "gǎndào bàoqiàn", "ko": "미안함을 느끼다", "type": "동목" }
+      ],
+      "confusables": [
+        {
+          "word": "道歉",
+          "pinyin": "dàoqiàn",
+          "linkedId": "HSK4-0006",
+          "diff": "抱歉은 '미안한 마음'(형용사)이라 '很抱歉'처럼 정도부사와 씁니다.\n道歉은 '사과하는 행동'(동사)이라 '跟/向 + 사람 + 道歉'으로 씁니다.\n'我向你抱歉', '我很道歉'은 둘 다 틀립니다.",
+          "examples": [
+            { "zh": "很抱歉，我来晚了。", "pinyin": "Hěn bàoqiàn, wǒ lái wǎn le.", "ko": "정말 죄송해요, 늦었어요." },
+            { "zh": "我向大家道歉。", "pinyin": "Wǒ xiàng dàjiā dàoqiàn.", "ko": "여러분께 사과드립니다." }
+          ]
+        }
+      ],
+      "mistakes": [
+        { "wrong": "我向你抱歉。", "right": "我向你道歉。", "why": "抱歉은 형용사라 '向 + 사람'과 쓰지 않습니다. 행동으로 사과할 때는 道歉, 마음을 말할 때는 '我很抱歉'입니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "真___，我今天有事，去不了了。", "answer": "抱歉", "choices": ["抱歉", "失望", "合适", "准时"], "ko": "정말 미안, 오늘 일이 있어서 못 가게 됐어." },
+          { "zh_with_blank": "___，让您久等了。", "answer": "抱歉", "choices": ["抱歉", "失望", "合适", "麻烦"], "ko": "죄송합니다, 오래 기다리셨죠." }
+        ],
+        "complete": [
+          { "ko": "정말 미안한데 내일 못 가.", "answer_zh": "很抱歉，我明天去不了。", "answer_pinyin": "Hěn bàoqiàn, wǒ míngtiān qù bu liǎo.", "chunks": ["很抱歉，", "我", "明天", "去不了"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0011",
+      "hanzi": "失望",
+      "pinyin": "shīwàng",
+      "pos": "형용사(동사 겸)",
+      "ko": "실망하다, 실망스럽다",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "기대가 어긋났을 때의 감정을 말할 때 씁니다. '不会让你失望的'처럼 기대를 저버리지 않겠다고 다짐할 때도 자주 들립니다.",
+      "examples": [
+        { "zh": "我对这次考试有点儿失望。", "pinyin": "Wǒ duì zhè cì kǎoshì yǒudiǎnr shīwàng.", "ko": "이번 시험은 좀 실망스러웠어." },
+        { "zh": "放心，我不会让你失望的。", "pinyin": "Fàngxīn, wǒ bú huì ràng nǐ shīwàng de.", "ko": "걱정 마, 실망시키지 않을게." },
+        { "zh": "电影没有我想的那么好，挺失望的。", "pinyin": "Diànyǐng méiyǒu wǒ xiǎng de nàme hǎo, tǐng shīwàng de.", "ko": "영화가 생각만큼 좋지 않아서 꽤 실망했어." }
+      ],
+      "collocations": [
+        { "zh": "对……失望", "pinyin": "duì … shīwàng", "ko": "~에 실망하다", "type": "관용" },
+        { "zh": "让人失望", "pinyin": "ràng rén shīwàng", "ko": "실망스럽다", "type": "관용" },
+        { "zh": "别让大家失望", "pinyin": "bié ràng dàjiā shīwàng", "ko": "모두를 실망시키지 마", "type": "관용" },
+        { "zh": "有点儿失望", "pinyin": "yǒudiǎnr shīwàng", "ko": "조금 실망하다", "type": "부동" }
+      ],
+      "mistakes": [
+        { "wrong": "我失望了他。", "right": "我对他很失望。", "why": "실망의 대상은 목적어가 아니라 '对 + 대상'으로 앞에 둡니다." },
+        { "wrong": "这个电影很失望。", "right": "这个电影让人很失望。", "why": "실망하는 것은 사람입니다. 대상이 주어면 '让人失望'으로 씁니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "他又没来，大家都很___。", "answer": "失望", "choices": ["失望", "抱歉", "合适", "准时"], "ko": "걔가 또 안 와서 다들 실망했어." },
+          { "zh_with_blank": "你放心，我不会让你___的。", "answer": "失望", "choices": ["失望", "抱歉", "麻烦", "合适"], "ko": "걱정 마, 실망시키지 않을게." }
+        ],
+        "complete": [
+          { "ko": "이번 시험은 좀 실망스러웠어.", "answer_zh": "我对这次考试有点儿失望。", "answer_pinyin": "Wǒ duì zhè cì kǎoshì yǒudiǎnr shīwàng.", "chunks": ["我", "对这次考试", "有点儿", "失望"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0012",
+      "hanzi": "准时",
+      "pinyin": "zhǔnshí",
+      "pos": "형용사",
+      "ko": "시간을 정확히 지키다, 제시간에",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "정해진 시각에 맞춰 도착·출발·시작할 때 씁니다. '他很准时'처럼 사람의 시간 습관을 말할 때도 씁니다.",
+      "examples": [
+        { "zh": "明天八点准时出发。", "pinyin": "Míngtiān bā diǎn zhǔnshí chūfā.", "ko": "내일 8시 정각에 출발해." },
+        { "zh": "他每次都很准时。", "pinyin": "Tā měi cì dōu hěn zhǔnshí.", "ko": "걔는 매번 시간 딱 지켜." },
+        { "zh": "不好意思，我没能准时到。", "pinyin": "Bù hǎoyìsi, wǒ méi néng zhǔnshí dào.", "ko": "미안, 제시간에 못 왔어." }
+      ],
+      "collocations": [
+        { "zh": "准时出发", "pinyin": "zhǔnshí chūfā", "ko": "제시간에 출발하다", "type": "부동" },
+        { "zh": "准时到", "pinyin": "zhǔnshí dào", "ko": "제시간에 도착하다", "type": "부동" },
+        { "zh": "准时开始", "pinyin": "zhǔnshí kāishǐ", "ko": "정시에 시작하다", "type": "부동" },
+        { "zh": "很准时", "pinyin": "hěn zhǔnshí", "ko": "시간을 잘 지킨다", "type": "관용" }
+      ],
+      "confusables": [
+        {
+          "word": "按时",
+          "pinyin": "ànshí",
+          "linkedId": "HSK4-0015",
+          "diff": "准时는 '정각에, 늦지 않게'로 도착·출발·시작 같은 한 시점에 씁니다. 형용사라 '他很准时'가 됩니다.\n按时는 '정해진 일정대로'로 약 먹기·숙제 내기처럼 반복되는 일에 강합니다.\n按时는 부사라 동사 앞에만 쓰고 '他很按时'는 어색합니다.",
+          "examples": [
+            { "zh": "火车准时到了。", "pinyin": "Huǒchē zhǔnshí dào le.", "ko": "기차가 제시간에 도착했어." },
+            { "zh": "你要按时吃药。", "pinyin": "Nǐ yào ànshí chī yào.", "ko": "약 제때 챙겨 먹어야 해." }
+          ]
+        }
+      ],
+      "mistakes": [
+        { "wrong": "他是很按时的人。", "right": "他是很准时的人。", "why": "사람의 성질(시간 잘 지킴)을 말할 때는 형용사 准时를 씁니다. 按时는 부사라 很 뒤에 오지 않습니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "明天的会九点开始，请大家___到。", "answer": "准时", "choices": ["准时", "正好", "竟然", "千万"], "ko": "내일 회의 9시 시작이니까 다들 제시간에 와 주세요.", "note": "按时到도 가능할 수 있어 보기에서 뺌(원어민 확인 필요)" },
+          { "zh_with_blank": "他每次都很___，从来没迟到过。", "answer": "准时", "choices": ["准时", "合适", "失望", "抱歉"], "ko": "걔는 매번 시간을 잘 지켜, 한 번도 늦은 적 없어." }
+        ],
+        "complete": [
+          { "ko": "내일 8시 정각에 출발해.", "answer_zh": "明天八点准时出发。", "answer_pinyin": "Míngtiān bā diǎn zhǔnshí chūfā.", "chunks": ["明天", "八点", "准时", "出发"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0013",
+      "hanzi": "千万",
+      "pinyin": "qiānwàn",
+      "pos": "부사",
+      "ko": "부디, 절대로(당부)",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "상대에게 꼭 하라거나 절대 하지 말라고 강하게 당부할 때 씁니다. 주로 '千万别……', '千万要……'로 남에게 당부할 때 쓰고, '我千万不能忘'처럼 스스로 다짐할 때도 씁니다.",
+      "examples": [
+        { "zh": "千万别告诉他。", "pinyin": "Qiānwàn bié gàosu tā.", "ko": "절대 걔한테 말하지 마." },
+        { "zh": "路上千万要小心。", "pinyin": "Lùshang qiānwàn yào xiǎoxīn.", "ko": "가는 길에 꼭 조심해." },
+        { "zh": "这件事你千万别忘了。", "pinyin": "Zhè jiàn shì nǐ qiānwàn bié wàng le.", "ko": "이 일 절대 잊으면 안 돼." }
+      ],
+      "collocations": [
+        { "zh": "千万别", "pinyin": "qiānwàn bié", "ko": "절대 ~하지 마", "type": "부동" },
+        { "zh": "千万要", "pinyin": "qiānwàn yào", "ko": "꼭 ~해야 해", "type": "부동" },
+        { "zh": "千万记住", "pinyin": "qiānwàn jìzhù", "ko": "꼭 기억해", "type": "부동" },
+        { "zh": "千万要小心", "pinyin": "qiānwàn yào xiǎoxīn", "ko": "부디 조심해", "type": "관용" }
+      ],
+      "mistakes": [
+        { "wrong": "我千万不去。", "right": "我肯定不去。", "why": "千万은 당부·다짐에 쓰고 보통 '千万别/千万要/千万不能' 꼴로 씁니다. 단순히 내 결정을 말할 때는 肯定 등을 씁니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "外面下雪了，你___要小心。", "answer": "千万", "choices": ["千万", "竟然", "正好", "难道"], "ko": "밖에 눈 와, 꼭 조심해." },
+          { "zh_with_blank": "这件事___别告诉我妈。", "answer": "千万", "choices": ["千万", "竟然", "按时", "正好"], "ko": "이 일은 절대 우리 엄마한테 말하지 마." }
+        ],
+        "complete": [
+          { "ko": "가는 길에 꼭 조심해.", "answer_zh": "路上千万要小心。", "answer_pinyin": "Lùshang qiānwàn yào xiǎoxīn.", "chunks": ["路上", "千万", "要", "小心"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0014",
+      "hanzi": "竟然",
+      "pinyin": "jìngrán",
+      "pos": "부사",
+      "ko": "뜻밖에도, 놀랍게도",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "예상과 전혀 다른 일이 일어나 놀랐을 때 씁니다. 좋은 일·나쁜 일 모두 쓰며, 말하는 사람의 놀람이 담깁니다. 보통 주어 뒤, 동사 앞에 둡니다.",
+      "examples": [
+        { "zh": "他竟然忘了我的生日。", "pinyin": "Tā jìngrán wàng le wǒ de shēngrì.", "ko": "걔가 내 생일을 잊어버리다니." },
+        { "zh": "四月竟然下雪了！", "pinyin": "Sìyuè jìngrán xià xuě le!", "ko": "4월에 눈이 오다니!" },
+        { "zh": "这么难的题，你竟然做出来了。", "pinyin": "Zhème nán de tí, nǐ jìngrán zuò chūlai le.", "ko": "이렇게 어려운 문제를 풀어내다니." }
+      ],
+      "collocations": [
+        { "zh": "竟然是", "pinyin": "jìngrán shì", "ko": "알고 보니 ~이라니", "type": "부동" },
+        { "zh": "竟然忘了", "pinyin": "jìngrán wàng le", "ko": "잊어버리다니", "type": "부동" },
+        { "zh": "竟然没来", "pinyin": "jìngrán méi lái", "ko": "안 오다니", "type": "부동" },
+        { "zh": "竟然还", "pinyin": "jìngrán hái", "ko": "아직도 ~하다니", "type": "부동" }
+      ],
+      "mistakes": [
+        { "wrong": "明天竟然会下雨。", "right": "明天可能会下雨。", "why": "竟然은 이미 일어났거나 새로 알게 된 사실에 놀랄 때 씁니다. 단순한 추측에는 可能 등을 씁니다. ('天气预报说明天竟然会下雪'처럼 들어서 알게 된 사실에 놀라는 말은 됩니다.)" }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "我等了他一个小时，他___没来。", "answer": "竟然", "choices": ["竟然", "千万", "按时", "正好"], "ko": "한 시간이나 기다렸는데 글쎄 걔가 안 왔더라." },
+          { "zh_with_blank": "我以为他不会来，他___来了。", "answer": "竟然", "choices": ["竟然", "千万", "否则", "难道"], "ko": "안 올 줄 알았는데 걔가 왔더라." }
+        ],
+        "complete": [
+          { "ko": "걔가 내 생일을 잊어버리다니.", "answer_zh": "他竟然忘了我的生日。", "answer_pinyin": "Tā jìngrán wàng le wǒ de shēngrì.", "chunks": ["他", "竟然", "忘了", "我的生日"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0015",
+      "hanzi": "按时",
+      "pinyin": "ànshí",
+      "pos": "부사",
+      "ko": "제때에, 정해진 시간대로",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "약 먹기, 밥 먹기, 숙제 내기처럼 정해진 일정을 빼먹지 않고 지킬 때 씁니다. 부모님·의사·선생님의 당부에서 자주 들립니다.",
+      "examples": [
+        { "zh": "一定要按时吃饭啊。", "pinyin": "Yídìng yào ànshí chī fàn a.", "ko": "밥 꼭 제때 챙겨 먹어." },
+        { "zh": "作业请按时交。", "pinyin": "Zuòyè qǐng ànshí jiāo.", "ko": "숙제는 기한 맞춰 내 주세요." },
+        { "zh": "医生让我按时吃药。", "pinyin": "Yīshēng ràng wǒ ànshí chī yào.", "ko": "의사가 약을 제때 먹으래." }
+      ],
+      "collocations": [
+        { "zh": "按时吃药", "pinyin": "ànshí chī yào", "ko": "제때 약을 먹다", "type": "부동" },
+        { "zh": "按时吃饭", "pinyin": "ànshí chī fàn", "ko": "제때 밥을 먹다", "type": "부동" },
+        { "zh": "按时交作业", "pinyin": "ànshí jiāo zuòyè", "ko": "숙제를 기한 내에 내다", "type": "부동" },
+        { "zh": "按时完成", "pinyin": "ànshí wánchéng", "ko": "기한 안에 끝내다", "type": "부동" }
+      ],
+      "confusables": [
+        {
+          "word": "准时",
+          "pinyin": "zhǔnshí",
+          "linkedId": "HSK4-0012",
+          "diff": "按时는 '정해진 일정대로'(부사)로 반복되는 일과·기한에 씁니다. 동사 앞에만 옵니다.\n准时는 '정각에'(형용사)로 도착·출발 같은 한 시점에 강하고, '很准时'처럼 서술어도 됩니다.\n'他很按时'는 어색하고 '他很准时'가 자연스럽습니다.",
+          "examples": [
+            { "zh": "他每天都按时吃药。", "pinyin": "Tā měi tiān dōu ànshí chī yào.", "ko": "걔는 매일 약을 제때 먹어." },
+            { "zh": "他每次都准时到。", "pinyin": "Tā měi cì dōu zhǔnshí dào.", "ko": "걔는 매번 제시간에 와." }
+          ]
+        }
+      ],
+      "mistakes": [
+        { "wrong": "他很按时。", "right": "他很准时。", "why": "按时는 부사라 很 뒤에서 서술어로 쓰지 않습니다. 사람이 시간을 잘 지킨다고 할 때는 准时를 씁니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "医生说你要___吃药。", "answer": "按时", "choices": ["按时", "千万", "竟然", "正好"], "ko": "의사 선생님이 약 제때 먹으래." },
+          { "zh_with_blank": "这个作业下周一要___交。", "answer": "按时", "choices": ["按时", "竟然", "难道", "千万"], "ko": "이 숙제는 다음 주 월요일까지 기한 맞춰 내야 해." }
+        ],
+        "complete": [
+          { "ko": "밥 꼭 제때 챙겨 먹어.", "answer_zh": "一定要按时吃饭啊。", "answer_pinyin": "Yídìng yào ànshí chī fàn a.", "chunks": ["一定要", "按时", "吃饭", "啊"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0016",
+      "hanzi": "正好",
+      "pinyin": "zhènghǎo",
+      "pos": "부사(형용사 겸)",
+      "ko": "마침, 딱 맞게",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "타이밍이 우연히 맞았을 때 '마침', 양·크기가 딱 맞을 때 '딱 좋다'로 씁니다. '正好，我也……'처럼 맞장구치며 말을 이을 때도 자주 씁니다.",
+      "examples": [
+        { "zh": "你来得正好，这道题我不会。", "pinyin": "Nǐ lái de zhènghǎo, zhè dào tí wǒ bú huì.", "ko": "마침 잘 왔다, 이 문제 모르겠어." },
+        { "zh": "我正好也要去超市。", "pinyin": "Wǒ zhènghǎo yě yào qù chāoshì.", "ko": "마침 나도 마트 가려던 참이야." },
+        { "zh": "一共一百块，正好。", "pinyin": "Yígòng yìbǎi kuài, zhènghǎo.", "ko": "다 해서 100위안, 딱 맞네." }
+      ],
+      "collocations": [
+        { "zh": "来得正好", "pinyin": "lái de zhènghǎo", "ko": "마침 잘 왔다", "type": "관용" },
+        { "zh": "正好有空", "pinyin": "zhènghǎo yǒu kòng", "ko": "마침 시간이 있다", "type": "부동" },
+        { "zh": "时间正好", "pinyin": "shíjiān zhènghǎo", "ko": "시간이 딱 맞다", "type": "관용" },
+        { "zh": "正好相反", "pinyin": "zhènghǎo xiāngfǎn", "ko": "정반대다", "type": "부동" }
+      ],
+      "mistakes": [
+        { "wrong": "我正好吃饭呢，等一下。", "right": "我正在吃饭呢，等一下。", "why": "正好는 '마침(타이밍이 맞다)'이고, 지금 하고 있는 동작은 正在로 말합니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "你来得___，我们刚要出发。", "answer": "正好", "choices": ["正好", "按时", "竟然", "千万"], "ko": "마침 잘 왔어, 우리 막 출발하려던 참이야." },
+          { "zh_with_blank": "我___也要去超市，一起走吧。", "answer": "正好", "choices": ["正好", "竟然", "千万", "按时"], "ko": "마침 나도 마트 가려던 참이야, 같이 가자." }
+        ],
+        "complete": [
+          { "ko": "마침 나도 마트 가려던 참이야.", "answer_zh": "我正好也要去超市。", "answer_pinyin": "Wǒ zhènghǎo yě yào qù chāoshì.", "chunks": ["我", "正好", "也要", "去超市"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0017",
+      "hanzi": "既然",
+      "pinyin": "jìrán",
+      "pos": "접속사",
+      "ko": "기왕 ~한 이상, ~한 바에야",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "이미 정해진 사실을 앞에 두고 '그렇다면 ~하자'라고 결론을 내리거나 권할 때 씁니다. 뒤에 就, 那(就)가 자주 따라옵니다.",
+      "examples": [
+        { "zh": "既然来了，就多玩儿几天吧。", "pinyin": "Jìrán lái le, jiù duō wánr jǐ tiān ba.", "ko": "이왕 왔으니 며칠 더 놀다 가." },
+        { "zh": "既然你不想去，那就算了。", "pinyin": "Jìrán nǐ bù xiǎng qù, nà jiù suàn le.", "ko": "네가 가기 싫다면 그럼 됐어." },
+        { "zh": "既然下雨了，我们在家看电影吧。", "pinyin": "Jìrán xià yǔ le, wǒmen zài jiā kàn diànyǐng ba.", "ko": "비도 오니까 집에서 영화 보자." }
+      ],
+      "collocations": [
+        { "zh": "既然……就……", "pinyin": "jìrán … jiù …", "ko": "기왕 ~했으니 ~하자", "type": "관용" },
+        { "zh": "既然这样", "pinyin": "jìrán zhèyàng", "ko": "그렇다면, 그럼", "type": "관용" },
+        { "zh": "既然决定了", "pinyin": "jìrán juédìng le", "ko": "이왕 정했으면", "type": "관용" }
+      ],
+      "mistakes": [
+        { "wrong": "既然下雨了，所以我们不去了。", "right": "既然下雨了，我们就不去了。", "why": "既然은 所以가 아니라 就·那(就)와 짝을 이룹니다." },
+        { "wrong": "既然明天可能下雨，我们就别去了。", "right": "如果明天下雨，我们就别去了。", "why": "既然 뒤에는 이미 확인된 사실이 옵니다. 아직 모르는 일을 가정할 때는 如果를 씁니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "___你已经决定了，我就不说什么了。", "answer": "既然", "choices": ["既然", "否则", "难道", "竟然"], "ko": "네가 이미 정했으면 나도 더 말 안 할게." },
+          { "zh_with_blank": "___大家都同意，那就这么定了。", "answer": "既然", "choices": ["既然", "否则", "难道", "千万"], "ko": "다들 찬성하니까 그럼 이렇게 정하자." }
+        ],
+        "complete": [
+          { "ko": "이왕 왔으니 며칠 더 놀다 가.", "answer_zh": "既然来了，就多玩儿几天吧。", "answer_pinyin": "Jìrán lái le, jiù duō wánr jǐ tiān ba.", "chunks": ["既然", "来了，", "就", "多玩儿几天吧"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0018",
+      "hanzi": "否则",
+      "pinyin": "fǒuzé",
+      "pos": "접속사",
+      "ko": "그렇지 않으면",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "'~해야 해, 안 그러면 ~'처럼 재촉하거나 경고할 때 씁니다. 否则는 不然·要不然보다 조금 딱딱한 말이라 당부·공지·업무 대화에서 잘 어울리고, 친구끼리는 不然을 더 자주 씁니다.",
+      "examples": [
+        { "zh": "快点儿走，否则要迟到了。", "pinyin": "Kuài diǎnr zǒu, fǒuzé yào chídào le.", "ko": "빨리 가자, 안 그러면 늦어." },
+        { "zh": "早点儿买票，否则就没座位了。", "pinyin": "Zǎo diǎnr mǎi piào, fǒuzé jiù méi zuòwèi le.", "ko": "표 일찍 사, 아니면 자리 없어." },
+        { "zh": "你得提前说，否则我来不及准备。", "pinyin": "Nǐ děi tíqián shuō, fǒuzé wǒ láibují zhǔnbèi.", "ko": "미리 말해 줘야 돼, 안 그러면 준비할 시간이 없어." }
+      ],
+      "collocations": [
+        { "zh": "否则就……", "pinyin": "fǒuzé jiù …", "ko": "그렇지 않으면 바로 ~", "type": "관용" },
+        { "zh": "否则会……", "pinyin": "fǒuzé huì …", "ko": "그렇지 않으면 ~할 것이다", "type": "관용" },
+        { "zh": "否则来不及了", "pinyin": "fǒuzé láibují le", "ko": "안 그러면 늦어", "type": "관용" }
+      ],
+      "mistakes": [
+        { "wrong": "如果不快点儿，否则要迟到了。", "right": "快点儿，否则要迟到了。", "why": "否则 자체가 '그렇지 않으면'이라 앞에 如果不를 겹쳐 쓰지 않습니다. 如果不를 쓰려면 뒤는 就로 받습니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "多穿点儿衣服，___会感冒的。", "answer": "否则", "choices": ["否则", "既然", "难道", "竟然"], "ko": "옷 좀 더 입어, 안 그러면 감기 걸려." },
+          { "zh_with_blank": "你必须今天交，___就来不及了。", "answer": "否则", "choices": ["否则", "既然", "竟然", "正好"], "ko": "오늘 꼭 내야 해, 안 그러면 늦어." }
+        ],
+        "complete": [
+          { "ko": "빨리 가자, 안 그러면 늦어.", "answer_zh": "快点儿走，否则要迟到了。", "answer_pinyin": "Kuài diǎnr zǒu, fǒuzé yào chídào le.", "chunks": ["快点儿走，", "否则", "要", "迟到了"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0019",
+      "hanzi": "来不及",
+      "pinyin": "láibují",
+      "pos": "기타(동사구·가능보어)",
+      "ko": "시간이 모자라 ~할 수 없다, 늦다",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "시간이 부족해서 무언가를 못 하게 됐을 때 씁니다. 반대말 来得及(láidejí, 아직 안 늦다)와 짝으로 '还来得及吗？'처럼 자주 묻습니다.",
+      "examples": [
+        { "zh": "来不及吃早饭了。", "pinyin": "Láibují chī zǎofàn le.", "ko": "아침 먹을 시간이 없어." },
+        { "zh": "现在去还来得及吗？", "pinyin": "Xiànzài qù hái láidejí ma?", "ko": "지금 가도 아직 안 늦을까?", "note": "반대말 来得及" },
+        { "zh": "太晚了，已经来不及了。", "pinyin": "Tài wǎn le, yǐjīng láibují le.", "ko": "너무 늦었어, 이제는 시간이 안 돼." }
+      ],
+      "collocations": [
+        { "zh": "来不及了", "pinyin": "láibují le", "ko": "늦었다, 시간이 없다", "type": "관용" },
+        { "zh": "来不及吃饭", "pinyin": "láibují chī fàn", "ko": "밥 먹을 시간이 없다", "type": "관용" },
+        { "zh": "来不及说", "pinyin": "láibují shuō", "ko": "말할 틈이 없다", "type": "관용" },
+        { "zh": "还来得及", "pinyin": "hái láidejí", "ko": "아직 늦지 않았다", "type": "관용" }
+      ],
+      "mistakes": [
+        { "wrong": "我没来不及吃早饭。", "right": "我没来得及吃早饭。", "why": "来不及에 이미 부정(不)이 들어 있어 没를 겹치지 않습니다. 지난 일을 말할 때는 '没来得及'를 씁니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "快走吧，再不走就___了。", "answer": "来不及", "choices": ["来不及", "推迟", "打扰", "商量"], "ko": "빨리 가자, 지금 안 가면 늦어." },
+          { "zh_with_blank": "我早上起晚了，___吃早饭了。", "answer": "来不及", "choices": ["来不及", "打扰", "提醒", "原谅"], "ko": "아침에 늦게 일어나서 아침 먹을 시간이 없었어." }
+        ],
+        "complete": [
+          { "ko": "너무 늦었어, 이제는 시간이 안 돼.", "answer_zh": "太晚了，已经来不及了。", "answer_pinyin": "Tài wǎn le, yǐjīng láibují le.", "chunks": ["太晚了，", "已经", "来不及", "了"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    },
+    {
+      "id": "HSK4-0020",
+      "hanzi": "难道",
+      "pinyin": "nándào",
+      "pos": "기타(반어 부사)",
+      "ko": "설마 ~란 말인가, 그럼 ~란 말이야?",
+      "level": { "hsk2": 4, "hsk3": null },
+      "situation": "믿기 어렵거나 따질 때 되묻는 말로 씁니다. 문장 끝은 보통 '吗？'로 끝납니다. 말투가 꽤 세서 윗사람에게는 조심해서 씁니다.",
+      "examples": [
+        { "zh": "难道你忘了？", "pinyin": "Nándào nǐ wàng le?", "ko": "설마 잊어버린 거야?" },
+        { "zh": "难道这不是你的错吗？", "pinyin": "Nándào zhè bú shì nǐ de cuò ma?", "ko": "그럼 이게 네 잘못이 아니란 말이야?" },
+        { "zh": "你难道不知道明天放假？", "pinyin": "Nǐ nándào bù zhīdào míngtiān fàngjià?", "ko": "너 설마 내일 쉬는 거 몰라?" }
+      ],
+      "collocations": [
+        { "zh": "难道……吗？", "pinyin": "nándào … ma?", "ko": "설마 ~란 말이야?", "type": "관용" },
+        { "zh": "难道不是吗？", "pinyin": "nándào bú shì ma?", "ko": "그렇지 않단 말이야?", "type": "관용" },
+        { "zh": "难道你不知道", "pinyin": "nándào nǐ bù zhīdào", "ko": "설마 너 모르는 거야", "type": "관용" }
+      ],
+      "mistakes": [
+        { "wrong": "难道你很忙。", "right": "难道你很忙吗？", "why": "难道는 되묻는 말(반어문)에만 써서 끝에 吗나 물음표가 옵니다. 평서문으로는 쓰지 않습니다." }
+      ],
+      "quiz": {
+        "cloze": [
+          { "zh_with_blank": "___你不认识我了吗？", "answer": "难道", "choices": ["难道", "竟然", "既然", "否则"], "ko": "설마 나 못 알아보는 거야?" },
+          { "zh_with_blank": "他都说对不起了，你___还不原谅他吗？", "answer": "难道", "choices": ["难道", "既然", "否则", "正好"], "ko": "걔가 미안하다고까지 했는데, 그래도 용서 안 해 줄 거야?" }
+        ],
+        "complete": [
+          { "ko": "그럼 이게 네 잘못이 아니란 말이야?", "answer_zh": "难道这不是你的错吗？", "answer_pinyin": "Nándào zhè bú shì nǐ de cuò ma?", "chunks": ["难道", "这", "不是", "你的错吗"] }
+        ]
+      },
+      "rights": { "class": "original", "review": "AI 초안" }
+    }
+  ],
+  "dialogs": [
+    {
+      "id": "HSK4-D1",
+      "title": "회의 시간, 오후로 미룰 수 있을까요?",
+      "situation": "신입 직원 小周가 자료가 늦게 와서 내일 오전 회의를 오후로 미루자고 선배 동료 陈姐에게 부탁한다.",
+      "tag": "직장",
+      "roles": [
+        { "role": "A", "name": "小周", "ko": "신입 직원" },
+        { "role": "B", "name": "陈姐", "ko": "선배 동료" }
+      ],
+      "lines": [
+        { "role": "A", "zh": "陈姐，打扰一下，现在方便吗？", "pinyin": "Chén jiě, dǎrǎo yíxià, xiànzài fāngbiàn ma?", "ko": "천 선배님, 잠깐 실례할게요. 지금 괜찮으세요?", "wordIds": ["HSK4-0002"] },
+        { "role": "B", "zh": "方便，怎么了？", "pinyin": "Fāngbiàn, zěnme le?", "ko": "괜찮아, 무슨 일이야?", "wordIds": [] },
+        { "role": "A", "zh": "明天上午的会，能不能推迟到下午？", "pinyin": "Míngtiān shàngwǔ de huì, néng bu néng tuīchí dào xiàwǔ?", "ko": "내일 오전 회의, 오후로 미룰 수 있을까요?", "wordIds": ["HSK4-0007"] },
+        { "role": "B", "zh": "为什么？材料还没准备好吗？", "pinyin": "Wèi shénme? Cáiliào hái méi zhǔnbèi hǎo ma?", "ko": "왜? 자료 아직 준비 안 됐어?", "wordIds": [] },
+        { "role": "A", "zh": "对，有些材料下午才到，上午来不及。", "pinyin": "Duì, yǒuxiē cáiliào xiàwǔ cái dào, shàngwǔ láibují.", "ko": "네, 일부 자료가 오후에야 와서 오전엔 시간이 안 돼요.", "wordIds": ["HSK4-0019"] },
+        { "role": "B", "zh": "那我跟经理商量一下。下午三点合适吗？", "pinyin": "Nà wǒ gēn jīnglǐ shāngliang yíxià. Xiàwǔ sān diǎn héshì ma?", "ko": "그럼 내가 팀장님이랑 상의해 볼게. 오후 3시 괜찮아?", "wordIds": ["HSK4-0004", "HSK4-0009"] },
+        { "role": "A", "zh": "正好，三点我也有空。", "pinyin": "Zhènghǎo, sān diǎn wǒ yě yǒu kòng.", "ko": "딱 좋아요, 3시면 저도 시간 돼요.", "wordIds": ["HSK4-0016"] },
+        { "role": "B", "zh": "行。不过材料还是要按时交。", "pinyin": "Xíng. Búguò cáiliào háishi yào ànshí jiāo.", "ko": "알았어. 근데 자료는 그래도 기한 맞춰 내야 해.", "wordIds": ["HSK4-0015"] },
+        { "role": "A", "zh": "明白，否则下午的会也开不了。", "pinyin": "Míngbai, fǒuzé xiàwǔ de huì yě kāi bu liǎo.", "ko": "알겠습니다, 안 그러면 오후 회의도 못 하니까요.", "wordIds": ["HSK4-0018"] },
+        { "role": "B", "zh": "好。今天下班前你提醒我一下，我来发个通知。", "pinyin": "Hǎo. Jīntiān xiàbān qián nǐ tíxǐng wǒ yíxià, wǒ lái fā ge tōngzhī.", "ko": "좋아. 오늘 퇴근 전에 나한테 한번 말해 줘, 내가 공지 올릴게.", "wordIds": ["HSK4-0001"] },
+        { "role": "A", "zh": "没问题。下午三点我一定准时到。", "pinyin": "Méi wèntí. Xiàwǔ sān diǎn wǒ yídìng zhǔnshí dào.", "ko": "알겠습니다. 오후 3시에 꼭 제시간에 갈게요.", "wordIds": ["HSK4-0012"] }
+      ]
+    },
+    {
+      "id": "HSK4-D2",
+      "title": "40분 지각한 친구",
+      "situation": "영화를 같이 보기로 한 친구 大刘가 40분이나 늦게 나타났다. 기다리던 小雨는 서운하다.",
+      "tag": "친구",
+      "roles": [
+        { "role": "A", "name": "小雨", "ko": "기다린 친구" },
+        { "role": "B", "name": "大刘", "ko": "늦은 친구" }
+      ],
+      "lines": [
+        { "role": "B", "zh": "抱歉抱歉，让你久等了！", "pinyin": "Bàoqiàn bàoqiàn, ràng nǐ jiǔ děng le!", "ko": "미안 미안, 오래 기다렸지!", "wordIds": ["HSK4-0010"] },
+        { "role": "A", "zh": "你竟然迟到了四十分钟！电影都开始了。", "pinyin": "Nǐ jìngrán chídào le sìshí fēnzhōng! Diànyǐng dōu kāishǐ le.", "ko": "40분이나 늦다니! 영화 벌써 시작했어.", "wordIds": ["HSK4-0014"] },
+        { "role": "B", "zh": "地铁出了点儿问题，手机又没电了。", "pinyin": "Dìtiě chū le diǎnr wèntí, shǒujī yòu méi diàn le.", "ko": "지하철에 문제가 좀 생겼는데 휴대폰 배터리까지 나갔어.", "wordIds": [] },
+        { "role": "A", "zh": "难道你不能借别人的手机打个电话吗？", "pinyin": "Nándào nǐ bù néng jiè biérén de shǒujī dǎ ge diànhuà ma?", "ko": "그럼 다른 사람 폰 빌려서 전화 한 통도 못 한단 말이야?", "wordIds": ["HSK4-0020"] },
+        { "role": "B", "zh": "是我不对，我跟你道歉。", "pinyin": "Shì wǒ bú duì, wǒ gēn nǐ dàoqiàn.", "ko": "내가 잘못했어, 사과할게.", "wordIds": ["HSK4-0006"] },
+        { "role": "A", "zh": "我等了你这么久，真的有点儿失望。", "pinyin": "Wǒ děng le nǐ zhème jiǔ, zhēn de yǒudiǎnr shīwàng.", "ko": "너 이렇게 오래 기다렸는데, 진짜 좀 실망이야.", "wordIds": ["HSK4-0011"] },
+        { "role": "B", "zh": "既然电影看不了，那我请你吃饭吧？", "pinyin": "Jìrán diànyǐng kàn bu liǎo, nà wǒ qǐng nǐ chī fàn ba?", "ko": "영화는 어차피 못 보게 됐으니까, 내가 밥 살게. 어때?", "wordIds": ["HSK4-0017"] },
+        { "role": "A", "zh": "别以为请我吃顿饭，我就原谅你了。", "pinyin": "Bié yǐwéi qǐng wǒ chī dùn fàn, wǒ jiù yuánliàng nǐ le.", "ko": "밥 산다고 내가 용서할 줄 알아?", "wordIds": ["HSK4-0005"] },
+        { "role": "B", "zh": "那再加一杯奶茶，行不行？", "pinyin": "Nà zài jiā yì bēi nǎichá, xíng bu xíng?", "ko": "그럼 밀크티 한 잔 추가, 어때?", "wordIds": [] },
+        { "role": "A", "zh": "行吧。下次千万别再迟到了。", "pinyin": "Xíng ba. Xià cì qiānwàn bié zài chídào le.", "ko": "알았어. 다음엔 절대 늦지 마.", "wordIds": ["HSK4-0013"] },
+        { "role": "B", "zh": "放心，下次我一定准时！", "pinyin": "Fàngxīn, xià cì wǒ yídìng zhǔnshí!", "ko": "걱정 마, 다음엔 꼭 시간 지킬게!", "wordIds": ["HSK4-0012"] }
+      ]
+    },
+    {
+      "id": "HSK4-D3",
+      "title": "어제 산 옷, 바꿀 수 있나요?",
+      "situation": "손님이 어제 산 옷이 작고 색도 마음에 들지 않아 환불을 원하지만, 할인 상품이라 교환만 된다.",
+      "tag": "쇼핑",
+      "roles": [
+        { "role": "A", "name": "顾客", "ko": "손님" },
+        { "role": "B", "name": "店员", "ko": "점원" }
+      ],
+      "lines": [
+        { "role": "A", "zh": "你好，麻烦你帮我看一下。这件衣服是昨天在这儿买的。", "pinyin": "Nǐ hǎo, máfan nǐ bāng wǒ kàn yíxià. Zhè jiàn yīfu shì zuótiān zài zhèr mǎi de.", "ko": "안녕하세요, 이것 좀 봐 주시겠어요? 어제 여기서 산 옷인데요.", "wordIds": ["HSK4-0003"] },
+        { "role": "B", "zh": "好的，有什么问题吗？", "pinyin": "Hǎo de, yǒu shénme wèntí ma?", "ko": "네, 무슨 문제 있으세요?", "wordIds": [] },
+        { "role": "A", "zh": "回家一穿，有点儿小，不太合适。", "pinyin": "Huí jiā yì chuān, yǒudiǎnr xiǎo, bú tài héshì.", "ko": "집에 가서 입어 보니 좀 작아서 잘 안 맞아요.", "wordIds": ["HSK4-0009"] },
+        { "role": "B", "zh": "可以换大一号的。您平时穿多大号的？", "pinyin": "Kěyǐ huàn dà yí hào de. Nín píngshí chuān duō dà hào de?", "ko": "한 치수 큰 걸로 바꿔 드릴 수 있어요. 평소에 몇 사이즈 입으세요?", "wordIds": [] },
+        { "role": "A", "zh": "其实这个颜色也不太适合我，能退吗？", "pinyin": "Qíshí zhège yánsè yě bú tài shìhé wǒ, néng tuì ma?", "ko": "사실 이 색도 저랑 잘 안 어울려서요. 환불돼요?", "wordIds": ["HSK4-0008"], "note": "退 = 5급 이상(추정), 확인 필요" },
+        { "role": "B", "zh": "很抱歉，打折的衣服只能换，不能退。", "pinyin": "Hěn bàoqiàn, dǎzhé de yīfu zhǐ néng huàn, bù néng tuì.", "ko": "죄송합니다, 할인 상품은 교환만 되고 환불은 안 돼요.", "wordIds": ["HSK4-0010"] },
+        { "role": "A", "zh": "啊？买的时候你们没提醒我啊。", "pinyin": "Á? Mǎi de shíhou nǐmen méi tíxǐng wǒ a.", "ko": "네? 살 때 그런 말 안 해 주셨잖아요.", "wordIds": ["HSK4-0001"] },
+        { "role": "B", "zh": "真不好意思。您可以换个颜色，这件蓝的应该挺适合您。", "pinyin": "Zhēn bù hǎoyìsi. Nín kěyǐ huàn ge yánsè, zhè jiàn lán de yīnggāi tǐng shìhé nín.", "ko": "정말 죄송해요. 다른 색으로 바꾸셔도 돼요. 이 파란색이 손님한테 잘 어울릴 것 같아요.", "wordIds": ["HSK4-0008"] },
+        { "role": "A", "zh": "既然不能退，那就换这件蓝的吧。", "pinyin": "Jìrán bù néng tuì, nà jiù huàn zhè jiàn lán de ba.", "ko": "환불이 안 된다니, 그럼 이 파란색으로 바꿀게요.", "wordIds": ["HSK4-0017"] },
+        { "role": "B", "zh": "好的，您先试一下，看看大小合适不合适。", "pinyin": "Hǎo de, nín xiān shì yíxià, kànkan dàxiǎo héshì bu héshì.", "ko": "네, 먼저 입어 보시고 사이즈가 맞는지 보세요.", "wordIds": ["HSK4-0009"] },
+        { "role": "A", "zh": "这件正好。麻烦你帮我换一下。", "pinyin": "Zhè jiàn zhènghǎo. Máfan nǐ bāng wǒ huàn yíxià.", "ko": "이건 딱 맞네요. 이걸로 바꿔 주세요.", "wordIds": ["HSK4-0016", "HSK4-0003"] },
+        { "role": "B", "zh": "没问题，请稍等。", "pinyin": "Méi wèntí, qǐng shāo děng.", "ko": "네, 잠시만 기다려 주세요.", "wordIds": [], "note": "稍 = 5급 이상(추정). 가게 관용구" }
+      ]
+    }
+  ]
+}

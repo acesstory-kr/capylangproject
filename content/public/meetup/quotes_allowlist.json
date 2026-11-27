@@ -1,0 +1,366 @@
+{
+ "doc": "허용 드라마 인용 목록 (export-public.ts 가 만든다, 손으로 고치지 않는다). 유출 검사(check:leaks)가 여기 있는 줄 ID와 원문이 글자까지 같은 대사만 통과시킨다. 회차당 최대 10줄.",
+ "perSessionMax": 10,
+ "entries": [
+  {
+   "episode": 1,
+   "session": 1,
+   "lineId": "S1-SC2-L01",
+   "zh": "你去不去书店？"
+  },
+  {
+   "episode": 1,
+   "session": 1,
+   "lineId": "S1-N05-L07",
+   "zh": "她被老师骂了 心情不好"
+  },
+  {
+   "episode": 1,
+   "session": 1,
+   "lineId": "S1-N08-L09",
+   "zh": "小鬼 你该不会把他认成我了吧？"
+  },
+  {
+   "episode": 1,
+   "session": 1,
+   "lineId": "S1-SC2-L10",
+   "zh": "哥哥 你好久没回家了"
+  },
+  {
+   "episode": 1,
+   "session": 1,
+   "lineId": "S1-SC1-L12",
+   "zh": "说的也是"
+  },
+  {
+   "episode": 1,
+   "session": 1,
+   "lineId": "S1-N09-L18",
+   "zh": "行 那我先去换衣服了啊"
+  },
+  {
+   "episode": 1,
+   "session": 1,
+   "lineId": "S1-SC2-L21",
+   "zh": "那你打算怎么办？"
+  },
+  {
+   "episode": 1,
+   "session": 1,
+   "lineId": "S1-SC3-L09",
+   "zh": "怎么可能？"
+  },
+  {
+   "episode": 1,
+   "session": 1,
+   "lineId": "S1-N07-L13",
+   "zh": "今天怎么这么奇怪？"
+  },
+  {
+   "episode": 1,
+   "session": 1,
+   "lineId": "S1-N09-L14",
+   "zh": "吃块水果"
+  },
+  {
+   "episode": 1,
+   "session": 2,
+   "lineId": "S2-SC1-L01",
+   "zh": "可以帮我拿张纸吗？"
+  },
+  {
+   "episode": 1,
+   "session": 2,
+   "lineId": "S2-N09-L17",
+   "zh": "我这两天没关系的"
+  },
+  {
+   "episode": 1,
+   "session": 2,
+   "lineId": "S2-SC1-L03",
+   "zh": "没事 不用担心"
+  },
+  {
+   "episode": 1,
+   "session": 2,
+   "lineId": "S2-SC2-L01",
+   "zh": "哥哥 你明天有空吗？"
+  },
+  {
+   "episode": 1,
+   "session": 2,
+   "lineId": "S2-SC2-L22",
+   "zh": "我可以不说吗？"
+  },
+  {
+   "episode": 1,
+   "session": 2,
+   "lineId": "S2-SC1-L12",
+   "zh": "不会的 你哥不是那么小气的人"
+  },
+  {
+   "episode": 1,
+   "session": 2,
+   "lineId": "S2-SC4-L15",
+   "zh": "现在天有点晚了 吃完饭再走吧"
+  },
+  {
+   "episode": 1,
+   "session": 2,
+   "lineId": "S2-SC4-L03",
+   "zh": "没事 顺路嘛"
+  },
+  {
+   "episode": 1,
+   "session": 2,
+   "lineId": "S3-SC1-L04",
+   "zh": "不用 只是懒得挤校车"
+  },
+  {
+   "episode": 1,
+   "session": 2,
+   "lineId": "S2-SC2-L10",
+   "zh": "我才不会跟我哥吵架"
+  },
+  {
+   "episode": 1,
+   "session": 3,
+   "lineId": "S3-SC3-L13",
+   "zh": "吃火锅还是吃烧烤？"
+  },
+  {
+   "episode": 1,
+   "session": 3,
+   "lineId": "S3-SC3-L06",
+   "zh": "吃烧烤吧"
+  },
+  {
+   "episode": 1,
+   "session": 3,
+   "lineId": "S3-SC4-L01",
+   "zh": "你一般几点到学校啊？"
+  },
+  {
+   "episode": 1,
+   "session": 3,
+   "lineId": "S3-N10-L13",
+   "zh": "该不会他不打算来吧？"
+  },
+  {
+   "episode": 1,
+   "session": 3,
+   "lineId": "S3-SC4-L13",
+   "zh": "6点钟啊 记得定个闹钟"
+  },
+  {
+   "episode": 1,
+   "session": 3,
+   "lineId": "S3-SC4-L22",
+   "zh": "一早吧 越早越好"
+  },
+  {
+   "episode": 1,
+   "session": 3,
+   "lineId": "S3-N11-L13",
+   "zh": "我在办公室等着你家长"
+  },
+  {
+   "episode": 1,
+   "session": 3,
+   "lineId": "S3-SC3-L16",
+   "zh": "我等会儿还要去打工呢"
+  },
+  {
+   "episode": 1,
+   "session": 3,
+   "lineId": "S3-N06-L03",
+   "zh": "我不想吃"
+  },
+  {
+   "episode": 1,
+   "session": 3,
+   "lineId": "S3-N10-L03",
+   "zh": "他怎么还没来？"
+  },
+  {
+   "episode": 2,
+   "session": 1,
+   "lineId": "E2S1-SC1-L01",
+   "zh": "你吃早餐了吗？"
+  },
+  {
+   "episode": 2,
+   "session": 1,
+   "lineId": "E2S1-SC1-L03",
+   "zh": "有什么好吃的？"
+  },
+  {
+   "episode": 2,
+   "session": 1,
+   "lineId": "E2S1-SC1-L10",
+   "zh": "还要别的什么吗？"
+  },
+  {
+   "episode": 2,
+   "session": 1,
+   "lineId": "E2S1-SC2-L03",
+   "zh": "然后你一直附和他就行了"
+  },
+  {
+   "episode": 2,
+   "session": 1,
+   "lineId": "E2S1-SC2-L11",
+   "zh": "我可以的"
+  },
+  {
+   "episode": 2,
+   "session": 1,
+   "lineId": "E2S1-SC3-L19",
+   "zh": "老师 您贵姓？"
+  },
+  {
+   "episode": 2,
+   "session": 1,
+   "lineId": "E2S1-N01-L17",
+   "zh": "那… 我给你道个歉"
+  },
+  {
+   "episode": 2,
+   "session": 1,
+   "lineId": "E2S1-N02-L13",
+   "zh": "去前面那个早餐店写作业去"
+  },
+  {
+   "episode": 2,
+   "session": 1,
+   "lineId": "E2S1-SC3-L07",
+   "zh": "不好意思啊 老师"
+  },
+  {
+   "episode": 2,
+   "session": 1,
+   "lineId": "E2S1-SC2-L05",
+   "zh": "对了 你一会儿千万别多说话"
+  },
+  {
+   "episode": 2,
+   "session": 2,
+   "lineId": "E2S2-SC1-L10",
+   "zh": "下周我生日你一定要过来啊"
+  },
+  {
+   "episode": 2,
+   "session": 2,
+   "lineId": "E2S2-SC1-L14",
+   "zh": "这点小事包在我身上"
+  },
+  {
+   "episode": 2,
+   "session": 2,
+   "lineId": "E2S2-SC1-L17",
+   "zh": "想吃什么随便点"
+  },
+  {
+   "episode": 2,
+   "session": 2,
+   "lineId": "E2S2-SC2-L12",
+   "zh": "别让你妈妈担心"
+  },
+  {
+   "episode": 2,
+   "session": 2,
+   "lineId": "E2S2-SC2-L19",
+   "zh": "有我在 没问题的"
+  },
+  {
+   "episode": 2,
+   "session": 2,
+   "lineId": "E2S2-SC4-L10",
+   "zh": "这不就对了吗？"
+  },
+  {
+   "episode": 2,
+   "session": 2,
+   "lineId": "E2S2-SC2-L14",
+   "zh": "你放心 我绝对不会让他欺负你"
+  },
+  {
+   "episode": 2,
+   "session": 2,
+   "lineId": "E2S2-SC3-L01",
+   "zh": "你为什么不回答我？"
+  },
+  {
+   "episode": 2,
+   "session": 2,
+   "lineId": "E2S2-N07-L02",
+   "zh": "为什么不关门？"
+  },
+  {
+   "episode": 2,
+   "session": 2,
+   "lineId": "E2S2-SC3-L07",
+   "zh": "我不要去"
+  },
+  {
+   "episode": 2,
+   "session": 3,
+   "lineId": "E2S3-SC1-L06",
+   "zh": "路上堵车了呀"
+  },
+  {
+   "episode": 2,
+   "session": 3,
+   "lineId": "E2S3-SC3-L03",
+   "zh": "你们怎么才回来啊？"
+  },
+  {
+   "episode": 2,
+   "session": 3,
+   "lineId": "E2S3-SC2-L01",
+   "zh": "怎么了？ 不舒服啊？"
+  },
+  {
+   "episode": 2,
+   "session": 3,
+   "lineId": "E2S3-N01-L08",
+   "zh": "你觉得我会嫌贵？"
+  },
+  {
+   "episode": 2,
+   "session": 3,
+   "lineId": "E2S3-SC2-L08",
+   "zh": "不用了 我自己去就好"
+  },
+  {
+   "episode": 2,
+   "session": 3,
+   "lineId": "E2S3-SC4-L06",
+   "zh": "来 帮我把这个下单了就行"
+  },
+  {
+   "episode": 2,
+   "session": 3,
+   "lineId": "E2S3-SC3-L15",
+   "zh": "你随便划几个 我请客"
+  },
+  {
+   "episode": 2,
+   "session": 3,
+   "lineId": "E2S3-SC2-L14",
+   "zh": "快去吧"
+  },
+  {
+   "episode": 2,
+   "session": 3,
+   "lineId": "E2S3-SC4-L13",
+   "zh": "我开车 我不喝"
+  },
+  {
+   "episode": 2,
+   "session": 3,
+   "lineId": "E2S3-N01-L06",
+   "zh": "不是说去商场吃火锅吗？"
+  }
+ ]
+}

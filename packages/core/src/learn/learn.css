@@ -1,0 +1,194 @@
+/* 쪽집게 문장·전체 듣기 버튼·탭 모양 (연구실과 카피랑 공용). 연구실 lab-v2.css 에서 옮겼다. */
+.lab-seg--tabs4 {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: var(--cl-space-3);
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  overflow: visible;
+  margin-bottom: var(--cl-space-4);
+}
+.lab-seg--tabs4 .cl-seg__item {
+  min-height: 48px;
+  padding: var(--cl-space-1) var(--cl-space-2);
+  border: 1px solid var(--cl-color-border-subtle);
+  border-radius: var(--cl-radius-md);
+  background: var(--cl-color-surface);
+  font-size: var(--cl-text-base);
+  font-weight: 600;
+  line-height: 1.25;
+}
+.lab-seg--tabs4 .cl-seg__item:hover {
+  background: var(--cl-color-bg-subtle);
+}
+.lab-seg--tabs4 .cl-seg__item[aria-checked='true'] {
+  border-color: var(--cl-color-brand);
+  background: var(--cl-color-brand);
+  color: var(--cl-color-text-on-brand);
+}
+.lab-seg--line {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  border: 0;
+  border-bottom: 1px solid var(--cl-color-border-subtle);
+  border-radius: 0;
+  background: transparent;
+  overflow: visible;
+  margin-bottom: var(--cl-space-4);
+}
+.lab-seg--line .cl-seg__item {
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  color: var(--cl-color-text-secondary);
+  font-size: var(--cl-text-base);
+  font-weight: 600;
+}
+.lab-seg--line .cl-seg__item[aria-checked='true'] {
+  background: transparent;
+  border-bottom-color: var(--cl-color-brand);
+  color: var(--cl-color-text-primary);
+}
+@media (max-width: 720px) {
+  .lab-seg--tabs4 {
+    gap: var(--cl-space-2);
+    grid-auto-flow: row;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .lab-seg--tabs4 .cl-seg__item {
+    font-size: var(--cl-text-sm);
+  }
+}
+.lab-lbtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 var(--cl-space-3);
+  border: 1px solid var(--cl-color-border-strong);
+  border-radius: 10px;
+  background: var(--cl-color-surface);
+  color: var(--cl-color-text-primary);
+  font: inherit;
+  font-size: var(--cl-text-sm);
+  font-weight: 600;
+  cursor: pointer;
+}
+.lab-lbtn svg {
+  width: 18px;
+  height: 18px;
+}
+.lab-lbtn--play {
+  border-color: var(--cl-color-brand);
+  background: var(--cl-color-brand);
+  color: var(--cl-color-text-on-brand);
+}
+.lab-lbtn--play:hover {
+  background: var(--cl-color-brand-hover);
+}
+.lab-lbtn.is-on {
+  border-color: var(--cl-color-success-fg);
+  background: var(--cl-color-success-bg);
+  color: var(--cl-color-success-fg);
+}
+:root {
+  --lab-gold: #b8902f;
+  --lab-hl: #ffe58a;
+  --lab-red: #a8362a;
+}
+:root[data-theme='dark'] {
+  --lab-gold: #d9b45c;
+  --lab-hl: rgba(255, 214, 102, 0.38);
+  --lab-red: #f2a99d;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-theme='system'] {
+    --lab-gold: #d9b45c;
+    --lab-hl: rgba(255, 214, 102, 0.38);
+    --lab-red: #f2a99d;
+  }
+}
+.lab-lbtn.is-playing {
+  background: var(--cl-color-brand-hover);
+}
+.lab-lines__rep {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--cl-color-border-strong);
+  border-radius: 50%;
+  background: var(--cl-color-surface);
+  color: var(--cl-color-text-primary);
+  cursor: pointer;
+}
+.lab-lines__rep svg {
+  width: 16px;
+  height: 16px;
+}
+.lab-lines__rep.is-on {
+  border-color: var(--cl-color-success-fg);
+  background: var(--cl-color-success-bg);
+  color: var(--cl-color-success-fg);
+}
+.lab-pick {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+.lab-pick__zh {
+  font-size: clamp(22px, 2.2vw, 26px);
+  font-weight: 700;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.lab-pick--md .lab-pick__zh {
+  font-size: 20px;
+}
+.lab-pick__cut {
+  color: var(--lab-gold);
+  font-weight: 400;
+}
+.lab-pick__hlw {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  vertical-align: bottom;
+  line-height: 1.15;
+}
+.lab-pick__lab {
+  margin-bottom: 1px;
+  color: var(--lab-red);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.lab-pick__mark {
+  background: linear-gradient(transparent 55%, var(--lab-hl) 55%);
+  color: inherit;
+  padding: 0 1px;
+}
+.lab-pick__py {
+  margin: 0;
+  font-size: var(--cl-text-base);
+  color: var(--cl-color-text-secondary);
+}
+.lab-pick__gloss {
+  margin: 0;
+  font-size: var(--cl-text-base);
+  font-weight: 600;
+  color: var(--cl-color-success-fg);
+}
+.lab-pick__ko {
+  margin: 0;
+  font-size: var(--cl-text-base);
+}

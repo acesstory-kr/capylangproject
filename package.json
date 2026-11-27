@@ -1,0 +1,32 @@
+{
+  "name": "capylang-public",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "카피랑(CapyLang) 공개판: 드라마 핵심 문장으로 배우는 중국어 스터디 사이트 (과제 제출용)",
+  "workspaces": [
+    "apps/capylang",
+    "packages/core"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @capylang/app",
+    "build": "npm run build -w @capylang/app",
+    "test": "vitest run",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "26.6.6",
+    "eslint": "10.15.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "globals": "17.14.0",
+    "jsdom": "31.0.1",
+    "prettier": "3.10.1",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.73.0",
+    "vitest": "5.1.0"
+  }
+}
